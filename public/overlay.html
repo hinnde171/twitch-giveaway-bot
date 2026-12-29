@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giveaway Overlay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&family=JetBrains+Mono:wght@700&family=Montserrat:wght@700;800;900&family=Oswald:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/overlay.css" />
+  </head>
+  <body>
+    <main id="stage" class="stage align-left is-hidden" data-theme="obs_glass" aria-live="polite">
+      <div id="overlayFrame" class="overlay-frame">
+        <!-- Floating transparent idle text & last-participant rotation -->
+        <section id="idleSection" class="idle-section hidden">
+          <div id="idlePromoView" class="idle-view idle-promo-view">
+            <div id="idlePromoLines" class="idle-promo-lines"></div>
+          </div>
+          <div id="idleLastView" class="idle-view idle-last-view hidden">
+            <div class="idle-last-block">
+              <div class="idle-last-tag">ПОСЛЕДНИЙ УЧАСТНИК</div>
+              <div class="idle-last-row">
+                <span id="idleLastName" class="idle-last-name"></span>
+                <span id="idleLastBadges" class="badges-row"></span>
+              </div>
+              <div id="idleLastMeta" class="idle-last-meta"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Active giveaway HUD container -->
+        <div id="hudWrap" class="hud-wrap hidden">
+          <div id="card" class="card">
+            <div class="card-decor" aria-hidden="true"></div>
+
+            <header id="cardHeader" class="card-header">
+              <span class="header-line header-line-left" aria-hidden="true"></span>
+              <div class="header-pill">
+                <span class="header-dot" aria-hidden="true"></span>
+                <span id="headerLabel" class="header-label">РОЗЫГРЫШ</span>
+              </div>
+              <span class="header-line header-line-right" aria-hidden="true"></span>
+              <span id="testBadge" class="test-badge hidden">ТЕСТ</span>
+            </header>
+
+            <section id="reelSection" class="reel-section hidden">
+              <div class="reel-viewport">
+                <div id="reelHighlight" class="reel-highlight" aria-hidden="true">
+                  <div class="reel-lock-flash"></div>
+                </div>
+                <div id="reelPointerLeft" class="reel-pointer reel-pointer-left" aria-hidden="true"></div>
+                <div id="reelPointerRight" class="reel-pointer reel-pointer-right" aria-hidden="true"></div>
+                <div id="reelTrack" class="reel-track"></div>
+              </div>
+              <div id="animStage" class="anim-stage hidden"></div>
+            </section>
+
+            <section id="winnerSection" class="winner-section hidden">
+              <div class="winner-row">
+                <span id="winnerName" class="winner-name"></span>
+                <span id="winnerBadges" class="badges-row"></span>
+              </div>
+              <div id="statusBadge" class="status-badge"></div>
+              <div id="progressWrap" class="progress-wrap hidden">
+                <div id="progressBar" class="progress-bar"></div>
+              </div>
+              <div id="replyBox" class="reply-box hidden">
+                <span id="replyText" class="reply-text"></span>
+              </div>
+            </section>
+
+            <footer class="card-footer" aria-hidden="true">
+              <div class="footer-ornament" aria-hidden="true">
+                <span class="footer-ornament-bar"></span>
+              </div>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="/overlay.js"></script>
+  </body>
+</html>

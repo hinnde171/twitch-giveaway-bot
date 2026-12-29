@@ -1,0 +1,23 @@
+{
+  "name": "twitch-giveaway-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Local zero-dependency Twitch giveaway bot with OBS Browser Source overlay, 6 themes, and 6 roll animations",
+  "keywords": [
+    "twitch",
+    "giveaway",
+    "obs",
+    "overlay",
+    "bot",
+    "nodejs",
+    "zero-dependencies"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}

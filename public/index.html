@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Twitch Giveaway Bot</title>
+    <link rel="stylesheet" href="/panel.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <h1>Розыгрыш Twitch</h1>
+        </div>
+        <div id="ircStatusPill" class="status-pill status-idle" title="Статус подключения к Twitch IRC">
+          <span class="status-dot"></span>
+          <span id="ircStatusText">Канал не задан</span>
+        </div>
+      </header>
+
+      <div id="ircErrorBanner" class="banner banner-error hidden"></div>
+      <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+      <section class="card">
+        <div class="form-row">
+          <label class="field flex-1">
+            <span>Канал Twitch</span>
+            <input
+              id="channelInput"
+              type="text"
+              placeholder="например, my_channel"
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </label>
+          <button id="connectBtn" class="btn btn-secondary align-end" type="button">
+            Подключить
+          </button>
+        </div>
+
+        <div class="form-row">
+          <label class="field flex-1">
+            <span>Кодовое слово</span>
+            <input
+              id="keywordInput"
+              type="text"
+              placeholder="!участвую"
+              autocomplete="off"
+            />
+          </label>
+          <label class="field field-mode">
+            <span>Поиск</span>
+            <select id="matchModeSelect">
+              <option value="exact">Точное слово</option>
+              <option value="contains">Содержит</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="card actions-card">
+        <div class="actions-grid">
+          <button id="toggleCollectBtn" class="btn btn-start" type="button">
+            <span id="collectDot" class="pulse-dot hidden"></span>
+            <span id="toggleCollectText">Начать сбор</span>
+          </button>
+          <button id="rollBtn" class="btn btn-primary" type="button">
+            Выбрать победителя <span id="rollCountBadge" class="count-badge">0</span>
+          </button>
+          <button id="rerollBtn" class="btn btn-warning" type="button" disabled>
+            Реролл
+          </button>
+          <button id="hideBtn" class="btn btn-secondary" type="button" disabled>
+            Скрыть оверлей
+          </button>
+        </div>
+        <div class="anim-picker-row">
+          <label class="field flex-1">
+            <span>Анимация розыгрыша</span>
+            <select id="rollAnimationSelect">
+              <option value="drum">3D Барабан</option>
+              <option value="case_strip">Кейс-рулетка (CS)</option>
+              <option value="split_flap">Перекидное табло</option>
+              <option value="spotlight_grid">Сетка-отсев</option>
+              <option value="cyber_decrypt">Дешифратор</option>
+              <option value="tactical_lock">Захват цели</option>
+              <option value="random">Случайная (все 6)</option>
+            </select>
+          </label>
+          <label class="field field-duration">
+            <span>Прокрутка (сек.)</span>
+            <input id="quickRollDurationInput" type="number" min="1" max="120" step="0.5" />
+          </label>
+        </div>
+        <div class="theme-picker-row">
+          <label class="field flex-1">
+            <span>Дизайн розыгрыша</span>
+            <select id="overlayThemeSelect">
+              <option value="clean_minimal">Чистый (без фона)</option>
+              <option value="obs_glass">Матовое стекло</option>
+              <option value="twitch_neon">Неон Twitch</option>
+              <option value="esports_carbon">Киберспорт HUD</option>
+              <option value="studio_light">Светлая студия</option>
+              <option value="retro_arcade">Аркада золото</option>
+            </select>
+          </label>
+          <a
+            id="openThemesBtn"
+            class="btn btn-secondary align-end"
+            href="/themes"
+            target="_blank"
+            rel="noopener"
+          >
+            Превью
+          </a>
+        </div>
+        <div class="actions-sub">
+          <button id="clearBtn" class="btn btn-ghost" type="button">
+            Очистить список
+          </button>
+          <button id="quickTestBtn" class="btn btn-ghost" type="button">
+            Тест оверлея
+          </button>
+        </div>
+      </section>
+
+      <section class="card banner-card">
+        <div class="banner-card-header">
+          <span class="section-label">Баннер на оверлее</span>
+          <label class="checkbox-row checkbox-inline">
+            <input id="idleBannerEnabledCheckbox" type="checkbox" />
+            <span>Показывать</span>
+          </label>
+        </div>
+        <div class="banner-color-toolbar" role="toolbar" aria-label="Цвет выделенного текста">
+          <div class="color-swatches">
+            <button type="button" class="color-swatch is-default" data-color="" style="--swatch: #ffffff" title="Белый (обычный)" aria-label="Белый (обычный)"></button>
+            <button type="button" class="color-swatch" data-color="#22c55e" style="--swatch: #22c55e" title="Зелёный" aria-label="Зелёный"></button>
+            <button type="button" class="color-swatch" data-color="#ee222b" style="--swatch: #ee222b" title="Красный" aria-label="Красный"></button>
+            <button type="button" class="color-swatch" data-color="#facc15" style="--swatch: #facc15" title="Жёлтый" aria-label="Жёлтый"></button>
+            <button type="button" class="color-swatch" data-color="#fb923c" style="--swatch: #fb923c" title="Оранжевый" aria-label="Оранжевый"></button>
+            <button type="button" class="color-swatch" data-color="#38bdf8" style="--swatch: #38bdf8" title="Голубой" aria-label="Голубой"></button>
+            <button type="button" class="color-swatch" data-color="#a855f7" style="--swatch: #a855f7" title="Фиолетовый" aria-label="Фиолетовый"></button>
+            <button type="button" class="color-swatch" data-color="#f472b6" style="--swatch: #f472b6" title="Розовый" aria-label="Розовый"></button>
+            <label class="color-picker-swatch" title="Свой цвет">
+              <input id="bannerCustomColorInput" type="color" value="#22c55e" aria-label="Выбрать свой цвет" />
+            </label>
+          </div>
+          <button id="bannerClearColorsBtn" type="button" class="btn btn-ghost btn-xs" title="Сбросить цвета">Сброс</button>
+        </div>
+        <div
+          id="idleBannerEditor"
+          class="banner-editor"
+          contenteditable="true"
+          role="textbox"
+          aria-multiline="true"
+          aria-label="Текст баннера на оверлее"
+          data-placeholder="РОЗЫГРЫШ&#10;ПИШИ {keyword}&#10;УЧАСТНИКОВ: {count}"
+          spellcheck="false"
+        ></div>
+        <div class="form-row">
+          <label class="field flex-1">
+            <span>Выравнивание</span>
+            <select id="idleBannerAlignSelect">
+              <option value="left">Слева</option>
+              <option value="center">По центру</option>
+              <option value="right">Справа</option>
+            </select>
+          </label>
+          <button id="saveBannerBtn" class="btn btn-secondary align-end" type="button">
+            Применить
+          </button>
+        </div>
+        <div class="form-row">
+          <label class="field flex-1">
+            <span>Смена каждые (сек.)</span>
+            <input id="idleBannerIntervalInput" type="number" min="3" max="300" step="1" />
+          </label>
+          <label class="field flex-1">
+            <span>Показ ника (сек.)</span>
+            <input id="idleBannerLastDurationInput" type="number" min="2" max="60" step="1" />
+          </label>
+        </div>
+        <label class="checkbox-row">
+          <input id="idleBannerShowLastCheckbox" type="checkbox" />
+          <span>Чередовать с последним участником</span>
+        </label>
+        <small class="hint">
+          Выделите часть текста и нажмите на цвет. Переменные: <code>{keyword}</code>, <code>{count}</code>.
+        </small>
+      </section>
+
+      <section class="card size-card">
+        <div class="banner-card-header">
+          <span class="section-label">Размер оверлея и текста</span>
+          <button id="resetOverlaySizeBtn" type="button" class="btn btn-ghost btn-xs">
+            Сброс (100%)
+          </button>
+        </div>
+        <div class="size-control-row">
+          <div class="size-control-label">
+            <span>Оверлей</span>
+            <span id="overlayPixelSizeBadge" class="size-meta">640×300</span>
+          </div>
+          <div class="size-control-inputs">
+            <input id="overlayScaleRange" type="range" min="40" max="250" step="5" value="100" aria-label="Масштаб оверлея" />
+            <div class="size-number-wrap">
+              <input id="overlayScaleInput" type="number" min="40" max="250" step="1" value="100" aria-label="Масштаб оверлея в процентах" />
+              <span class="size-unit">%</span>
+            </div>
+          </div>
+        </div>
+        <div class="size-control-row">
+          <div class="size-control-label">
+            <span>Текст</span>
+            <span class="size-meta">баннер и рулетка</span>
+          </div>
+          <div class="size-control-inputs">
+            <input id="overlayTextScaleRange" type="range" min="50" max="200" step="5" value="100" aria-label="Размер текста" />
+            <div class="size-number-wrap">
+              <input id="overlayTextScaleInput" type="number" min="50" max="200" step="1" value="100" aria-label="Размер текста в процентах" />
+              <span class="size-unit">%</span>
+            </div>
+          </div>
+        </div>
+        <small id="overlaySizeHint" class="hint">
+          Изменения сразу применяются в OBS. Базовый размер источника: 640×300.
+        </small>
+      </section>
+
+      <section id="winnerCard" class="card winner-card hidden">
+        <div class="winner-header">
+          <span class="section-label">Текущий победитель</span>
+          <span id="winnerPhaseBadge" class="phase-badge"></span>
+        </div>
+        <div class="winner-main">
+          <div class="winner-identity">
+            <span id="winnerName" class="winner-name"></span>
+            <span id="winnerBadges" class="badges-row"></span>
+          </div>
+          <button id="copyWinnerBtn" class="btn btn-secondary btn-sm" type="button">
+            Копировать ник
+          </button>
+        </div>
+        <div id="winnerTimerRow" class="timer-row hidden">
+          <span id="winnerTimerText" class="timer-text">Ждём ответ: 30с</span>
+          <div class="timer-bar-track">
+            <div id="winnerTimerBar" class="timer-bar-fill"></div>
+          </div>
+        </div>
+        <div id="chatAnnounceNote" class="announce-note hidden"></div>
+        <div class="winner-messages-box">
+          <div class="messages-header">Сообщения победителя в чате</div>
+          <ul id="winnerMessagesList" class="messages-list"></ul>
+        </div>
+      </section>
+
+      <section class="card participants-card">
+        <div class="participants-header">
+          <div class="participants-stats">
+            <span class="section-label">Участники</span>
+            <span id="participantsCountText" class="stats-chip">0</span>
+            <span id="excludedCountText" class="stats-chip stats-chip-muted hidden"></span>
+          </div>
+          <input
+            id="searchInput"
+            class="search-input"
+            type="search"
+            placeholder="Поиск по нику..."
+            autocomplete="off"
+          />
+        </div>
+        <ul id="participantsList" class="participants-list"></ul>
+        <div id="participantsEmpty" class="empty-state">
+          Пока нет участников. Нажмите «Начать сбор», чтобы бот начал ловить кодовое слово в чате.
+        </div>
+      </section>
+
+      <details id="settingsDetails" class="card settings-card">
+        <summary class="settings-summary">
+          <span>Настройки и интеграция с OBS</span>
+          <span class="chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="settings-body">
+          <div class="settings-group">
+            <h3>Ссылки для OBS</h3>
+            <div class="url-row">
+              <span class="url-label">Док-панель OBS</span>
+              <div class="url-copy-row">
+                <input id="dockUrlInput" type="text" readonly />
+                <button class="btn btn-secondary btn-sm copy-btn" data-copy="dockUrlInput" type="button">
+                  Копировать
+                </button>
+              </div>
+            </div>
+            <div class="url-row">
+              <span id="overlayUrlLabel" class="url-label">Оверлей (Браузер, 640×300)</span>
+              <div class="url-copy-row">
+                <input id="overlayUrlInput" type="text" readonly />
+                <button class="btn btn-secondary btn-sm copy-btn" data-copy="overlayUrlInput" type="button">
+                  Копировать
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="settings-group">
+            <h3>Таймеры розыгрыша</h3>
+            <div class="form-row">
+              <label class="field flex-1">
+                <span>Ожидание ответа (сек.)</span>
+                <input id="responseTimeoutInput" type="number" min="5" max="300" step="1" />
+              </label>
+              <label class="field flex-1">
+                <span>Скрывать итог через (сек.)</span>
+                <input id="resultDisplaySecInput" type="number" min="5" max="300" step="1" />
+              </label>
+              <label class="field flex-1">
+                <span>Прокрутка рулетки (сек.)</span>
+                <input id="rollDurationInput" type="number" min="1" max="120" step="0.5" />
+              </label>
+            </div>
+            <label class="checkbox-row">
+              <input id="autoStartCollectingCheckbox" type="checkbox" />
+              <span>Автоматически начинать сбор при запуске бота</span>
+            </label>
+          </div>
+
+          <div class="settings-group">
+            <h3>Отправка сообщения в чат Twitch (OAuth)</h3>
+            <label class="checkbox-row">
+              <input id="announceInChatCheckbox" type="checkbox" />
+              <span>Писать о победителе в чат Twitch после прокрутки</span>
+            </label>
+            <label class="field">
+              <span>Ник аккаунта бота (или твой ник)</span>
+              <input
+                id="botUsernameInput"
+                type="text"
+                placeholder="например, my_giveaway_bot"
+                autocomplete="off"
+                spellcheck="false"
+              />
+            </label>
+            <div class="field">
+              <div class="label-with-badge">
+                <span>OAuth-токен (chat:read, chat:edit)</span>
+                <span id="tokenStatusBadge" class="token-badge hidden">Токен сохранён</span>
+              </div>
+              <div class="token-input-row">
+                <input
+                  id="oauthTokenInput"
+                  type="password"
+                  placeholder="Вставь новый токен (не отображается)"
+                  autocomplete="new-password"
+                />
+                <button id="clearTokenBtn" class="btn btn-danger btn-sm hidden" type="button">
+                  Удалить
+                </button>
+              </div>
+              <small class="hint">
+                Токен хранится только локально в config.json и никогда не показывается на экране. Без токена бот работает в режиме чтения чата.
+              </small>
+            </div>
+            <label class="field">
+              <span>Шаблон сообщения в чат</span>
+              <textarea id="announceTemplateInput" rows="2"></textarea>
+              <small class="hint">Переменные: <code>{winner}</code> — ник, <code>{seconds}</code> — время ответа.</small>
+            </label>
+          </div>
+
+          <div class="settings-group">
+            <h3>Игнорируемые чат-боты</h3>
+            <label class="field">
+              <span>Ники через запятую или с новой строки</span>
+              <textarea id="ignoredUsersInput" rows="3" spellcheck="false"></textarea>
+            </label>
+          </div>
+
+          <div class="settings-footer">
+            <button id="saveSettingsBtn" class="btn btn-primary" type="button">
+              Сохранить настройки
+            </button>
+          </div>
+        </div>
+      </details>
+    </div>
+    <script src="/panel.js"></script>
+  </body>
+</html>
