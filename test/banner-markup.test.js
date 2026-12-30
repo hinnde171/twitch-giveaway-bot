@@ -384,13 +384,17 @@ describe('Banner color markup (overlay.js & panel.js)', () => {
     assert.match(css, /\.stage\.align-right\s+\.overlay-frame\s*\{[^}]*transform-origin:\s*right center;/);
   });
 
-  it('exposes all 6 neutral overlay themes, resolves invalid names cleanly, and sets data-theme on #stage', () => {
+  it('exposes all 10 neutral overlay themes, resolves invalid names cleanly, and sets data-theme on #stage', () => {
     const expected = [
       'obs_glass',
       'twitch_neon',
       'esports_carbon',
       'studio_light',
       'retro_arcade',
+      'sakura_pink',
+      'dynamic_pill',
+      'golden_ticket',
+      'broadcast_ribbon',
       'clean_minimal',
     ];
     assert.deepEqual(plain(overlay.OVERLAY_THEMES), expected);
@@ -442,7 +446,7 @@ describe('Banner color markup (overlay.js & panel.js)', () => {
     assert.equal(attrs['data-theme'], 'obs_glass');
   });
 
-  it('defines CSS rules for all 6 neutral themes in overlay.css', () => {
+  it('defines CSS rules for all 10 neutral themes in overlay.css', () => {
     const css = fs.readFileSync(path.join(ROOT_DIR, 'public/overlay.css'), 'utf8');
     for (const theme of [
       'obs_glass',
@@ -450,6 +454,10 @@ describe('Banner color markup (overlay.js & panel.js)', () => {
       'esports_carbon',
       'studio_light',
       'retro_arcade',
+      'sakura_pink',
+      'dynamic_pill',
+      'golden_ticket',
+      'broadcast_ribbon',
       'clean_minimal',
     ]) {
       assert.ok(
@@ -457,5 +465,25 @@ describe('Banner color markup (overlay.js & panel.js)', () => {
         `Missing CSS selector for theme ${theme}`,
       );
     }
+    assert.ok(
+      css.includes(".stage[data-theme='sakura_pink'] .hud-wrap"),
+      'Missing .hud-wrap rule for sakura_pink',
+    );
+    assert.ok(
+      css.includes(".stage[data-theme='sakura_pink'] .card-decor"),
+      'Missing .card-decor rule for sakura_pink',
+    );
+    assert.ok(
+      css.includes(".stage[data-theme='dynamic_pill'] .hud-wrap"),
+      'Missing .hud-wrap rule for dynamic_pill',
+    );
+    assert.ok(
+      css.includes(".stage[data-theme='golden_ticket'] .card-decor"),
+      'Missing .card-decor rule for golden_ticket',
+    );
+    assert.ok(
+      css.includes(".stage[data-theme='broadcast_ribbon'] .reel-section"),
+      'Missing .reel-section rule for broadcast_ribbon',
+    );
   });
 });

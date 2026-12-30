@@ -13,6 +13,10 @@ const OVERLAY_THEMES = [
   'esports_carbon',
   'studio_light',
   'retro_arcade',
+  'sakura_pink',
+  'dynamic_pill',
+  'golden_ticket',
+  'broadcast_ribbon',
   'clean_minimal',
 ];
 const DEFAULT_OVERLAY_THEME = 'obs_glass';

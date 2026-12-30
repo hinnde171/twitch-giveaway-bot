@@ -1,9 +1,9 @@
 {
   "name": "twitch-giveaway-bot",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "license": "MIT",
-  "description": "Local zero-dependency Twitch giveaway bot with OBS Browser Source overlay, 6 themes, and 6 roll animations",
+  "description": "Local zero-dependency Twitch giveaway bot with OBS Browser Source overlay, 10 themes, and 6 roll animations",
   "keywords": [
     "twitch",
     "giveaway",

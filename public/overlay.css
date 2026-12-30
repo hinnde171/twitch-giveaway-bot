@@ -1521,7 +1521,7 @@ body {
 }
 
 /* =====================================================================
- * Neutral Theme System (6 ready-to-use designs)
+ * Neutral Theme System (10 ready-to-use designs)
  * ===================================================================== */
 .card-decor,
 .header-dot,
@@ -1533,7 +1533,11 @@ body {
 .stage[data-theme='twitch_neon'],
 .stage[data-theme='esports_carbon'],
 .stage[data-theme='studio_light'],
-.stage[data-theme='retro_arcade'] {
+.stage[data-theme='retro_arcade'],
+.stage[data-theme='sakura_pink'],
+.stage[data-theme='dynamic_pill'],
+.stage[data-theme='golden_ticket'],
+.stage[data-theme='broadcast_ribbon'] {
   --t-font-display: 'Inter', 'Montserrat', 'Segoe UI', sans-serif;
   --t-font-header: var(--t-font-display);
   --t-radius: 16px;
@@ -1597,7 +1601,11 @@ body {
 .stage[data-theme='twitch_neon'] .hud-wrap,
 .stage[data-theme='esports_carbon'] .hud-wrap,
 .stage[data-theme='studio_light'] .hud-wrap,
-.stage[data-theme='retro_arcade'] .hud-wrap {
+.stage[data-theme='retro_arcade'] .hud-wrap,
+.stage[data-theme='sakura_pink'] .hud-wrap,
+.stage[data-theme='dynamic_pill'] .hud-wrap,
+.stage[data-theme='golden_ticket'] .hud-wrap,
+.stage[data-theme='broadcast_ribbon'] .hud-wrap {
   padding: 12px 10px;
   border-radius: 0;
   background: transparent;
@@ -1609,7 +1617,11 @@ body {
 .stage[data-theme='twitch_neon'] .card-decor,
 .stage[data-theme='esports_carbon'] .card-decor,
 .stage[data-theme='studio_light'] .card-decor,
-.stage[data-theme='retro_arcade'] .card-decor {
+.stage[data-theme='retro_arcade'] .card-decor,
+.stage[data-theme='sakura_pink'] .card-decor,
+.stage[data-theme='dynamic_pill'] .card-decor,
+.stage[data-theme='golden_ticket'] .card-decor,
+.stage[data-theme='broadcast_ribbon'] .card-decor {
   display: block;
   position: absolute;
   inset: 0;
@@ -1621,7 +1633,11 @@ body {
 .stage[data-theme='twitch_neon'] .header-dot,
 .stage[data-theme='esports_carbon'] .header-dot,
 .stage[data-theme='studio_light'] .header-dot,
-.stage[data-theme='retro_arcade'] .header-dot {
+.stage[data-theme='retro_arcade'] .header-dot,
+.stage[data-theme='sakura_pink'] .header-dot,
+.stage[data-theme='dynamic_pill'] .header-dot,
+.stage[data-theme='golden_ticket'] .header-dot,
+.stage[data-theme='broadcast_ribbon'] .header-dot {
   display: inline-block;
   width: 6px;
   height: 6px;
@@ -1635,7 +1651,11 @@ body {
 .stage[data-theme='twitch_neon'] .footer-ornament,
 .stage[data-theme='esports_carbon'] .footer-ornament,
 .stage[data-theme='studio_light'] .footer-ornament,
-.stage[data-theme='retro_arcade'] .footer-ornament {
+.stage[data-theme='retro_arcade'] .footer-ornament,
+.stage[data-theme='sakura_pink'] .footer-ornament,
+.stage[data-theme='dynamic_pill'] .footer-ornament,
+.stage[data-theme='golden_ticket'] .footer-ornament,
+.stage[data-theme='broadcast_ribbon'] .footer-ornament {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1647,7 +1667,11 @@ body {
 .stage[data-theme='twitch_neon'] .footer-ornament-bar,
 .stage[data-theme='esports_carbon'] .footer-ornament-bar,
 .stage[data-theme='studio_light'] .footer-ornament-bar,
-.stage[data-theme='retro_arcade'] .footer-ornament-bar {
+.stage[data-theme='retro_arcade'] .footer-ornament-bar,
+.stage[data-theme='sakura_pink'] .footer-ornament-bar,
+.stage[data-theme='dynamic_pill'] .footer-ornament-bar,
+.stage[data-theme='golden_ticket'] .footer-ornament-bar,
+.stage[data-theme='broadcast_ribbon'] .footer-ornament-bar {
   display: block;
   width: 176px;
   height: 3px;
@@ -1661,7 +1685,11 @@ body {
 .stage[data-theme='twitch_neon'] .idle-last-tag,
 .stage[data-theme='esports_carbon'] .idle-last-tag,
 .stage[data-theme='studio_light'] .idle-last-tag,
-.stage[data-theme='retro_arcade'] .idle-last-tag {
+.stage[data-theme='retro_arcade'] .idle-last-tag,
+.stage[data-theme='sakura_pink'] .idle-last-tag,
+.stage[data-theme='dynamic_pill'] .idle-last-tag,
+.stage[data-theme='golden_ticket'] .idle-last-tag,
+.stage[data-theme='broadcast_ribbon'] .idle-last-tag {
   background: var(--t-idle-tag-bg);
   color: var(--t-idle-tag-text);
   border-radius: 999px;
@@ -1673,7 +1701,11 @@ body {
 .stage[data-theme='twitch_neon'] .card,
 .stage[data-theme='esports_carbon'] .card,
 .stage[data-theme='studio_light'] .card,
-.stage[data-theme='retro_arcade'] .card {
+.stage[data-theme='retro_arcade'] .card,
+.stage[data-theme='sakura_pink'] .card,
+.stage[data-theme='dynamic_pill'] .card,
+.stage[data-theme='golden_ticket'] .card,
+.stage[data-theme='broadcast_ribbon'] .card {
   font-family: var(--t-font-display);
   border-radius: var(--t-radius);
   padding: 12px 20px 10px;
@@ -1687,7 +1719,11 @@ body {
 .stage[data-theme='twitch_neon'] .card-header,
 .stage[data-theme='esports_carbon'] .card-header,
 .stage[data-theme='studio_light'] .card-header,
-.stage[data-theme='retro_arcade'] .card-header {
+.stage[data-theme='retro_arcade'] .card-header,
+.stage[data-theme='sakura_pink'] .card-header,
+.stage[data-theme='dynamic_pill'] .card-header,
+.stage[data-theme='golden_ticket'] .card-header,
+.stage[data-theme='broadcast_ribbon'] .card-header {
   gap: 10px;
   min-height: 28px;
 }
@@ -1696,7 +1732,11 @@ body {
 .stage[data-theme='twitch_neon'] .header-line-left,
 .stage[data-theme='esports_carbon'] .header-line-left,
 .stage[data-theme='studio_light'] .header-line-left,
-.stage[data-theme='retro_arcade'] .header-line-left {
+.stage[data-theme='retro_arcade'] .header-line-left,
+.stage[data-theme='sakura_pink'] .header-line-left,
+.stage[data-theme='dynamic_pill'] .header-line-left,
+.stage[data-theme='golden_ticket'] .header-line-left,
+.stage[data-theme='broadcast_ribbon'] .header-line-left {
   background: linear-gradient(90deg, transparent, var(--t-header-line));
 }
 
@@ -1704,7 +1744,11 @@ body {
 .stage[data-theme='twitch_neon'] .header-line-right,
 .stage[data-theme='esports_carbon'] .header-line-right,
 .stage[data-theme='studio_light'] .header-line-right,
-.stage[data-theme='retro_arcade'] .header-line-right {
+.stage[data-theme='retro_arcade'] .header-line-right,
+.stage[data-theme='sakura_pink'] .header-line-right,
+.stage[data-theme='dynamic_pill'] .header-line-right,
+.stage[data-theme='golden_ticket'] .header-line-right,
+.stage[data-theme='broadcast_ribbon'] .header-line-right {
   background: linear-gradient(90deg, var(--t-header-line), transparent);
 }
 
@@ -1712,7 +1756,11 @@ body {
 .stage[data-theme='twitch_neon'] .header-pill,
 .stage[data-theme='esports_carbon'] .header-pill,
 .stage[data-theme='studio_light'] .header-pill,
-.stage[data-theme='retro_arcade'] .header-pill {
+.stage[data-theme='retro_arcade'] .header-pill,
+.stage[data-theme='sakura_pink'] .header-pill,
+.stage[data-theme='dynamic_pill'] .header-pill,
+.stage[data-theme='golden_ticket'] .header-pill,
+.stage[data-theme='broadcast_ribbon'] .header-pill {
   gap: 7px;
   padding: 4px 16px;
   border-radius: 999px;
@@ -1725,7 +1773,11 @@ body {
 .stage[data-theme='twitch_neon'] .header-label,
 .stage[data-theme='esports_carbon'] .header-label,
 .stage[data-theme='studio_light'] .header-label,
-.stage[data-theme='retro_arcade'] .header-label {
+.stage[data-theme='retro_arcade'] .header-label,
+.stage[data-theme='sakura_pink'] .header-label,
+.stage[data-theme='dynamic_pill'] .header-label,
+.stage[data-theme='golden_ticket'] .header-label,
+.stage[data-theme='broadcast_ribbon'] .header-label {
   font-family: var(--t-font-header);
   color: var(--t-header-color);
   text-shadow: none;
@@ -1735,7 +1787,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-replied,
 .stage[data-theme='esports_carbon'] .card.state-replied,
 .stage[data-theme='studio_light'] .card.state-replied,
-.stage[data-theme='retro_arcade'] .card.state-replied {
+.stage[data-theme='retro_arcade'] .card.state-replied,
+.stage[data-theme='sakura_pink'] .card.state-replied,
+.stage[data-theme='dynamic_pill'] .card.state-replied,
+.stage[data-theme='golden_ticket'] .card.state-replied,
+.stage[data-theme='broadcast_ribbon'] .card.state-replied {
   border-color: var(--t-replied-border);
   box-shadow: var(--t-card-shadow), 0 0 22px rgba(34, 197, 94, 0.28);
 }
@@ -1744,7 +1800,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-timeout,
 .stage[data-theme='esports_carbon'] .card.state-timeout,
 .stage[data-theme='studio_light'] .card.state-timeout,
-.stage[data-theme='retro_arcade'] .card.state-timeout {
+.stage[data-theme='retro_arcade'] .card.state-timeout,
+.stage[data-theme='sakura_pink'] .card.state-timeout,
+.stage[data-theme='dynamic_pill'] .card.state-timeout,
+.stage[data-theme='golden_ticket'] .card.state-timeout,
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout {
   border-color: var(--t-timeout-border);
   box-shadow: var(--t-card-shadow), 0 0 22px rgba(245, 158, 11, 0.24);
 }
@@ -1753,7 +1813,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-replied .header-pill,
 .stage[data-theme='esports_carbon'] .card.state-replied .header-pill,
 .stage[data-theme='studio_light'] .card.state-replied .header-pill,
-.stage[data-theme='retro_arcade'] .card.state-replied .header-pill {
+.stage[data-theme='retro_arcade'] .card.state-replied .header-pill,
+.stage[data-theme='sakura_pink'] .card.state-replied .header-pill,
+.stage[data-theme='dynamic_pill'] .card.state-replied .header-pill,
+.stage[data-theme='golden_ticket'] .card.state-replied .header-pill,
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .header-pill {
   background: linear-gradient(135deg, #22c55e, #15803d);
   border-color: rgba(134, 239, 172, 0.55);
 }
@@ -1763,11 +1827,19 @@ body {
 .stage[data-theme='esports_carbon'] .card.state-replied .header-label,
 .stage[data-theme='studio_light'] .card.state-replied .header-label,
 .stage[data-theme='retro_arcade'] .card.state-replied .header-label,
+.stage[data-theme='sakura_pink'] .card.state-replied .header-label,
+.stage[data-theme='dynamic_pill'] .card.state-replied .header-label,
+.stage[data-theme='golden_ticket'] .card.state-replied .header-label,
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .header-label,
 .stage[data-theme='obs_glass'] .card.state-timeout .header-label,
 .stage[data-theme='twitch_neon'] .card.state-timeout .header-label,
 .stage[data-theme='esports_carbon'] .card.state-timeout .header-label,
 .stage[data-theme='studio_light'] .card.state-timeout .header-label,
-.stage[data-theme='retro_arcade'] .card.state-timeout .header-label {
+.stage[data-theme='retro_arcade'] .card.state-timeout .header-label,
+.stage[data-theme='sakura_pink'] .card.state-timeout .header-label,
+.stage[data-theme='dynamic_pill'] .card.state-timeout .header-label,
+.stage[data-theme='golden_ticket'] .card.state-timeout .header-label,
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout .header-label {
   color: #ffffff;
 }
 
@@ -1775,7 +1847,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-replied .header-dot,
 .stage[data-theme='esports_carbon'] .card.state-replied .header-dot,
 .stage[data-theme='studio_light'] .card.state-replied .header-dot,
-.stage[data-theme='retro_arcade'] .card.state-replied .header-dot {
+.stage[data-theme='retro_arcade'] .card.state-replied .header-dot,
+.stage[data-theme='sakura_pink'] .card.state-replied .header-dot,
+.stage[data-theme='dynamic_pill'] .card.state-replied .header-dot,
+.stage[data-theme='golden_ticket'] .card.state-replied .header-dot,
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .header-dot {
   background: #dcfce7;
   box-shadow: 0 0 8px #86efac;
 }
@@ -1784,7 +1860,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-timeout .header-pill,
 .stage[data-theme='esports_carbon'] .card.state-timeout .header-pill,
 .stage[data-theme='studio_light'] .card.state-timeout .header-pill,
-.stage[data-theme='retro_arcade'] .card.state-timeout .header-pill {
+.stage[data-theme='retro_arcade'] .card.state-timeout .header-pill,
+.stage[data-theme='sakura_pink'] .card.state-timeout .header-pill,
+.stage[data-theme='dynamic_pill'] .card.state-timeout .header-pill,
+.stage[data-theme='golden_ticket'] .card.state-timeout .header-pill,
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout .header-pill {
   background: linear-gradient(135deg, #f59e0b, #b45309);
   border-color: rgba(253, 230, 138, 0.55);
 }
@@ -1793,7 +1873,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-timeout .header-dot,
 .stage[data-theme='esports_carbon'] .card.state-timeout .header-dot,
 .stage[data-theme='studio_light'] .card.state-timeout .header-dot,
-.stage[data-theme='retro_arcade'] .card.state-timeout .header-dot {
+.stage[data-theme='retro_arcade'] .card.state-timeout .header-dot,
+.stage[data-theme='sakura_pink'] .card.state-timeout .header-dot,
+.stage[data-theme='dynamic_pill'] .card.state-timeout .header-dot,
+.stage[data-theme='golden_ticket'] .card.state-timeout .header-dot,
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout .header-dot {
   background: #fef3c7;
   box-shadow: 0 0 8px #fde68a;
 }
@@ -1802,7 +1886,11 @@ body {
 .stage[data-theme='twitch_neon'] .card-footer,
 .stage[data-theme='esports_carbon'] .card-footer,
 .stage[data-theme='studio_light'] .card-footer,
-.stage[data-theme='retro_arcade'] .card-footer {
+.stage[data-theme='retro_arcade'] .card-footer,
+.stage[data-theme='sakura_pink'] .card-footer,
+.stage[data-theme='dynamic_pill'] .card-footer,
+.stage[data-theme='golden_ticket'] .card-footer,
+.stage[data-theme='broadcast_ribbon'] .card-footer {
   padding-top: 4px;
 }
 
@@ -1811,7 +1899,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-highlight,
 .stage[data-theme='esports_carbon'] .reel-highlight,
 .stage[data-theme='studio_light'] .reel-highlight,
-.stage[data-theme='retro_arcade'] .reel-highlight {
+.stage[data-theme='retro_arcade'] .reel-highlight,
+.stage[data-theme='sakura_pink'] .reel-highlight,
+.stage[data-theme='dynamic_pill'] .reel-highlight,
+.stage[data-theme='golden_ticket'] .reel-highlight,
+.stage[data-theme='broadcast_ribbon'] .reel-highlight {
   border-top: 1.5px solid var(--t-accent-border);
   border-bottom: 1.5px solid var(--t-accent-border);
   background: linear-gradient(90deg, var(--t-accent-soft) 0%, transparent 22%, transparent 78%, var(--t-accent-soft) 100%);
@@ -1821,7 +1913,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-highlight.is-tick,
 .stage[data-theme='esports_carbon'] .reel-highlight.is-tick,
 .stage[data-theme='studio_light'] .reel-highlight.is-tick,
-.stage[data-theme='retro_arcade'] .reel-highlight.is-tick {
+.stage[data-theme='retro_arcade'] .reel-highlight.is-tick,
+.stage[data-theme='sakura_pink'] .reel-highlight.is-tick,
+.stage[data-theme='dynamic_pill'] .reel-highlight.is-tick,
+.stage[data-theme='golden_ticket'] .reel-highlight.is-tick,
+.stage[data-theme='broadcast_ribbon'] .reel-highlight.is-tick {
   border-top-color: var(--t-accent-2);
   border-bottom-color: var(--t-accent-2);
   box-shadow: inset 0 0 18px var(--t-accent-glow);
@@ -1831,7 +1927,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-lock-flash,
 .stage[data-theme='esports_carbon'] .reel-lock-flash,
 .stage[data-theme='studio_light'] .reel-lock-flash,
-.stage[data-theme='retro_arcade'] .reel-lock-flash {
+.stage[data-theme='retro_arcade'] .reel-lock-flash,
+.stage[data-theme='sakura_pink'] .reel-lock-flash,
+.stage[data-theme='dynamic_pill'] .reel-lock-flash,
+.stage[data-theme='golden_ticket'] .reel-lock-flash,
+.stage[data-theme='broadcast_ribbon'] .reel-lock-flash {
   background: var(--t-lock-flash-bg);
 }
 
@@ -1839,7 +1939,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-locked .reel-highlight,
 .stage[data-theme='esports_carbon'] .card.state-locked .reel-highlight,
 .stage[data-theme='studio_light'] .card.state-locked .reel-highlight,
-.stage[data-theme='retro_arcade'] .card.state-locked .reel-highlight {
+.stage[data-theme='retro_arcade'] .card.state-locked .reel-highlight,
+.stage[data-theme='sakura_pink'] .card.state-locked .reel-highlight,
+.stage[data-theme='dynamic_pill'] .card.state-locked .reel-highlight,
+.stage[data-theme='golden_ticket'] .card.state-locked .reel-highlight,
+.stage[data-theme='broadcast_ribbon'] .card.state-locked .reel-highlight {
   border-top-color: var(--t-winner-border);
   border-bottom-color: var(--t-winner-border);
   background: var(--t-accent-soft);
@@ -1849,7 +1953,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-pointer,
 .stage[data-theme='esports_carbon'] .reel-pointer,
 .stage[data-theme='studio_light'] .reel-pointer,
-.stage[data-theme='retro_arcade'] .reel-pointer {
+.stage[data-theme='retro_arcade'] .reel-pointer,
+.stage[data-theme='sakura_pink'] .reel-pointer,
+.stage[data-theme='dynamic_pill'] .reel-pointer,
+.stage[data-theme='golden_ticket'] .reel-pointer,
+.stage[data-theme='broadcast_ribbon'] .reel-pointer {
   filter: drop-shadow(0 0 6px var(--t-accent-glow));
 }
 
@@ -1857,7 +1965,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-pointer-left,
 .stage[data-theme='esports_carbon'] .reel-pointer-left,
 .stage[data-theme='studio_light'] .reel-pointer-left,
-.stage[data-theme='retro_arcade'] .reel-pointer-left {
+.stage[data-theme='retro_arcade'] .reel-pointer-left,
+.stage[data-theme='sakura_pink'] .reel-pointer-left,
+.stage[data-theme='dynamic_pill'] .reel-pointer-left,
+.stage[data-theme='golden_ticket'] .reel-pointer-left,
+.stage[data-theme='broadcast_ribbon'] .reel-pointer-left {
   border-left-color: var(--t-pointer);
 }
 
@@ -1865,7 +1977,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-pointer-right,
 .stage[data-theme='esports_carbon'] .reel-pointer-right,
 .stage[data-theme='studio_light'] .reel-pointer-right,
-.stage[data-theme='retro_arcade'] .reel-pointer-right {
+.stage[data-theme='retro_arcade'] .reel-pointer-right,
+.stage[data-theme='sakura_pink'] .reel-pointer-right,
+.stage[data-theme='dynamic_pill'] .reel-pointer-right,
+.stage[data-theme='golden_ticket'] .reel-pointer-right,
+.stage[data-theme='broadcast_ribbon'] .reel-pointer-right {
   border-right-color: var(--t-pointer);
 }
 
@@ -1873,7 +1989,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-item,
 .stage[data-theme='esports_carbon'] .reel-item,
 .stage[data-theme='studio_light'] .reel-item,
-.stage[data-theme='retro_arcade'] .reel-item {
+.stage[data-theme='retro_arcade'] .reel-item,
+.stage[data-theme='sakura_pink'] .reel-item,
+.stage[data-theme='dynamic_pill'] .reel-item,
+.stage[data-theme='golden_ticket'] .reel-item,
+.stage[data-theme='broadcast_ribbon'] .reel-item {
   font-family: var(--t-font-display);
   color: var(--t-text-main);
   text-shadow: var(--t-text-shadow);
@@ -1883,7 +2003,11 @@ body {
 .stage[data-theme='twitch_neon'] .reel-item.is-center,
 .stage[data-theme='esports_carbon'] .reel-item.is-center,
 .stage[data-theme='studio_light'] .reel-item.is-center,
-.stage[data-theme='retro_arcade'] .reel-item.is-center {
+.stage[data-theme='retro_arcade'] .reel-item.is-center,
+.stage[data-theme='sakura_pink'] .reel-item.is-center,
+.stage[data-theme='dynamic_pill'] .reel-item.is-center,
+.stage[data-theme='golden_ticket'] .reel-item.is-center,
+.stage[data-theme='broadcast_ribbon'] .reel-item.is-center {
   background: var(--t-text-grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -1897,7 +2021,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-viewport,
 .stage[data-theme='esports_carbon'] .case-viewport,
 .stage[data-theme='studio_light'] .case-viewport,
-.stage[data-theme='retro_arcade'] .case-viewport {
+.stage[data-theme='retro_arcade'] .case-viewport,
+.stage[data-theme='sakura_pink'] .case-viewport,
+.stage[data-theme='dynamic_pill'] .case-viewport,
+.stage[data-theme='golden_ticket'] .case-viewport,
+.stage[data-theme='broadcast_ribbon'] .case-viewport {
   background: var(--t-viewport-bg);
   border-top-color: var(--t-tile-border);
   border-bottom-color: var(--t-tile-border);
@@ -1908,7 +2036,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-viewport::after,
 .stage[data-theme='esports_carbon'] .case-viewport::after,
 .stage[data-theme='studio_light'] .case-viewport::after,
-.stage[data-theme='retro_arcade'] .case-viewport::after {
+.stage[data-theme='retro_arcade'] .case-viewport::after,
+.stage[data-theme='sakura_pink'] .case-viewport::after,
+.stage[data-theme='dynamic_pill'] .case-viewport::after,
+.stage[data-theme='golden_ticket'] .case-viewport::after,
+.stage[data-theme='broadcast_ribbon'] .case-viewport::after {
   background: linear-gradient(
     90deg,
     var(--t-viewport-fade) 0%,
@@ -1922,7 +2054,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-tile,
 .stage[data-theme='esports_carbon'] .case-tile,
 .stage[data-theme='studio_light'] .case-tile,
-.stage[data-theme='retro_arcade'] .case-tile {
+.stage[data-theme='retro_arcade'] .case-tile,
+.stage[data-theme='sakura_pink'] .case-tile,
+.stage[data-theme='dynamic_pill'] .case-tile,
+.stage[data-theme='golden_ticket'] .case-tile,
+.stage[data-theme='broadcast_ribbon'] .case-tile {
   background: var(--t-tile-bg);
   border-color: var(--t-tile-border);
   border-radius: 8px;
@@ -1932,7 +2068,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-tile::after,
 .stage[data-theme='esports_carbon'] .case-tile::after,
 .stage[data-theme='studio_light'] .case-tile::after,
-.stage[data-theme='retro_arcade'] .case-tile::after {
+.stage[data-theme='retro_arcade'] .case-tile::after,
+.stage[data-theme='sakura_pink'] .case-tile::after,
+.stage[data-theme='dynamic_pill'] .case-tile::after,
+.stage[data-theme='golden_ticket'] .case-tile::after,
+.stage[data-theme='broadcast_ribbon'] .case-tile::after {
   background: linear-gradient(90deg, transparent, var(--t-text-muted), transparent);
   opacity: 0.4;
 }
@@ -1941,7 +2081,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-tile.is-accent::after,
 .stage[data-theme='esports_carbon'] .case-tile.is-accent::after,
 .stage[data-theme='studio_light'] .case-tile.is-accent::after,
-.stage[data-theme='retro_arcade'] .case-tile.is-accent::after {
+.stage[data-theme='retro_arcade'] .case-tile.is-accent::after,
+.stage[data-theme='sakura_pink'] .case-tile.is-accent::after,
+.stage[data-theme='dynamic_pill'] .case-tile.is-accent::after,
+.stage[data-theme='golden_ticket'] .case-tile.is-accent::after,
+.stage[data-theme='broadcast_ribbon'] .case-tile.is-accent::after {
   background: linear-gradient(90deg, var(--t-accent), var(--t-accent-2));
   opacity: 0.95;
 }
@@ -1950,7 +2094,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-tile.is-winner,
 .stage[data-theme='esports_carbon'] .case-tile.is-winner,
 .stage[data-theme='studio_light'] .case-tile.is-winner,
-.stage[data-theme='retro_arcade'] .case-tile.is-winner {
+.stage[data-theme='retro_arcade'] .case-tile.is-winner,
+.stage[data-theme='sakura_pink'] .case-tile.is-winner,
+.stage[data-theme='dynamic_pill'] .case-tile.is-winner,
+.stage[data-theme='golden_ticket'] .case-tile.is-winner,
+.stage[data-theme='broadcast_ribbon'] .case-tile.is-winner {
   border-color: var(--t-winner-border);
   background: var(--t-tile-winner-bg);
   box-shadow: 0 0 22px var(--t-accent-glow), inset 0 0 12px var(--t-accent-soft);
@@ -1960,7 +2108,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-tile.is-winner::after,
 .stage[data-theme='esports_carbon'] .case-tile.is-winner::after,
 .stage[data-theme='studio_light'] .case-tile.is-winner::after,
-.stage[data-theme='retro_arcade'] .case-tile.is-winner::after {
+.stage[data-theme='retro_arcade'] .case-tile.is-winner::after,
+.stage[data-theme='sakura_pink'] .case-tile.is-winner::after,
+.stage[data-theme='dynamic_pill'] .case-tile.is-winner::after,
+.stage[data-theme='golden_ticket'] .case-tile.is-winner::after,
+.stage[data-theme='broadcast_ribbon'] .case-tile.is-winner::after {
   background: linear-gradient(90deg, var(--t-accent), var(--t-accent-2), var(--t-accent));
   opacity: 1;
 }
@@ -1969,7 +2121,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-tile-idx,
 .stage[data-theme='esports_carbon'] .case-tile-idx,
 .stage[data-theme='studio_light'] .case-tile-idx,
-.stage[data-theme='retro_arcade'] .case-tile-idx {
+.stage[data-theme='retro_arcade'] .case-tile-idx,
+.stage[data-theme='sakura_pink'] .case-tile-idx,
+.stage[data-theme='dynamic_pill'] .case-tile-idx,
+.stage[data-theme='golden_ticket'] .case-tile-idx,
+.stage[data-theme='broadcast_ribbon'] .case-tile-idx {
   color: var(--t-text-muted);
 }
 
@@ -1977,7 +2133,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-tile-name,
 .stage[data-theme='esports_carbon'] .case-tile-name,
 .stage[data-theme='studio_light'] .case-tile-name,
-.stage[data-theme='retro_arcade'] .case-tile-name {
+.stage[data-theme='retro_arcade'] .case-tile-name,
+.stage[data-theme='sakura_pink'] .case-tile-name,
+.stage[data-theme='dynamic_pill'] .case-tile-name,
+.stage[data-theme='golden_ticket'] .case-tile-name,
+.stage[data-theme='broadcast_ribbon'] .case-tile-name {
   font-family: var(--t-font-display);
   color: var(--t-tile-text);
   text-shadow: var(--t-text-shadow);
@@ -1987,7 +2147,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-needle,
 .stage[data-theme='esports_carbon'] .case-needle,
 .stage[data-theme='studio_light'] .case-needle,
-.stage[data-theme='retro_arcade'] .case-needle {
+.stage[data-theme='retro_arcade'] .case-needle,
+.stage[data-theme='sakura_pink'] .case-needle,
+.stage[data-theme='dynamic_pill'] .case-needle,
+.stage[data-theme='golden_ticket'] .case-needle,
+.stage[data-theme='broadcast_ribbon'] .case-needle {
   background: linear-gradient(180deg, var(--t-accent), var(--t-accent-2), var(--t-accent));
   box-shadow: 0 0 10px var(--t-accent-glow);
 }
@@ -1996,7 +2160,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-arrow,
 .stage[data-theme='esports_carbon'] .case-arrow,
 .stage[data-theme='studio_light'] .case-arrow,
-.stage[data-theme='retro_arcade'] .case-arrow {
+.stage[data-theme='retro_arcade'] .case-arrow,
+.stage[data-theme='sakura_pink'] .case-arrow,
+.stage[data-theme='dynamic_pill'] .case-arrow,
+.stage[data-theme='golden_ticket'] .case-arrow,
+.stage[data-theme='broadcast_ribbon'] .case-arrow {
   filter: drop-shadow(0 0 6px var(--t-accent-glow));
 }
 
@@ -2004,7 +2172,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-arrow-top,
 .stage[data-theme='esports_carbon'] .case-arrow-top,
 .stage[data-theme='studio_light'] .case-arrow-top,
-.stage[data-theme='retro_arcade'] .case-arrow-top {
+.stage[data-theme='retro_arcade'] .case-arrow-top,
+.stage[data-theme='sakura_pink'] .case-arrow-top,
+.stage[data-theme='dynamic_pill'] .case-arrow-top,
+.stage[data-theme='golden_ticket'] .case-arrow-top,
+.stage[data-theme='broadcast_ribbon'] .case-arrow-top {
   border-top-color: var(--t-pointer);
 }
 
@@ -2012,7 +2184,11 @@ body {
 .stage[data-theme='twitch_neon'] .case-arrow-bottom,
 .stage[data-theme='esports_carbon'] .case-arrow-bottom,
 .stage[data-theme='studio_light'] .case-arrow-bottom,
-.stage[data-theme='retro_arcade'] .case-arrow-bottom {
+.stage[data-theme='retro_arcade'] .case-arrow-bottom,
+.stage[data-theme='sakura_pink'] .case-arrow-bottom,
+.stage[data-theme='dynamic_pill'] .case-arrow-bottom,
+.stage[data-theme='golden_ticket'] .case-arrow-bottom,
+.stage[data-theme='broadcast_ribbon'] .case-arrow-bottom {
   border-bottom-color: var(--t-pointer);
 }
 
@@ -2021,7 +2197,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-led,
 .stage[data-theme='esports_carbon'] .flap-led,
 .stage[data-theme='studio_light'] .flap-led,
-.stage[data-theme='retro_arcade'] .flap-led {
+.stage[data-theme='retro_arcade'] .flap-led,
+.stage[data-theme='sakura_pink'] .flap-led,
+.stage[data-theme='dynamic_pill'] .flap-led,
+.stage[data-theme='golden_ticket'] .flap-led,
+.stage[data-theme='broadcast_ribbon'] .flap-led {
   background: var(--t-accent-soft);
   border-color: var(--t-tile-border);
   box-shadow: 0 0 8px var(--t-accent-soft);
@@ -2031,7 +2211,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-led.is-tick,
 .stage[data-theme='esports_carbon'] .flap-led.is-tick,
 .stage[data-theme='studio_light'] .flap-led.is-tick,
-.stage[data-theme='retro_arcade'] .flap-led.is-tick {
+.stage[data-theme='retro_arcade'] .flap-led.is-tick,
+.stage[data-theme='sakura_pink'] .flap-led.is-tick,
+.stage[data-theme='dynamic_pill'] .flap-led.is-tick,
+.stage[data-theme='golden_ticket'] .flap-led.is-tick,
+.stage[data-theme='broadcast_ribbon'] .flap-led.is-tick {
   background: var(--t-accent);
   box-shadow: 0 0 14px var(--t-accent-glow);
 }
@@ -2040,7 +2224,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-wrap.is-locked .flap-led,
 .stage[data-theme='esports_carbon'] .flap-wrap.is-locked .flap-led,
 .stage[data-theme='studio_light'] .flap-wrap.is-locked .flap-led,
-.stage[data-theme='retro_arcade'] .flap-wrap.is-locked .flap-led {
+.stage[data-theme='retro_arcade'] .flap-wrap.is-locked .flap-led,
+.stage[data-theme='sakura_pink'] .flap-wrap.is-locked .flap-led,
+.stage[data-theme='dynamic_pill'] .flap-wrap.is-locked .flap-led,
+.stage[data-theme='golden_ticket'] .flap-wrap.is-locked .flap-led,
+.stage[data-theme='broadcast_ribbon'] .flap-wrap.is-locked .flap-led {
   background: var(--t-accent-2);
   box-shadow: 0 0 16px var(--t-accent-glow);
 }
@@ -2049,7 +2237,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-board,
 .stage[data-theme='esports_carbon'] .flap-board,
 .stage[data-theme='studio_light'] .flap-board,
-.stage[data-theme='retro_arcade'] .flap-board {
+.stage[data-theme='retro_arcade'] .flap-board,
+.stage[data-theme='sakura_pink'] .flap-board,
+.stage[data-theme='dynamic_pill'] .flap-board,
+.stage[data-theme='golden_ticket'] .flap-board,
+.stage[data-theme='broadcast_ribbon'] .flap-board {
   background: var(--t-flap-board-bg);
   border-color: var(--t-flap-border);
   border-radius: 10px;
@@ -2059,7 +2251,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-wrap.is-locked .flap-board,
 .stage[data-theme='esports_carbon'] .flap-wrap.is-locked .flap-board,
 .stage[data-theme='studio_light'] .flap-wrap.is-locked .flap-board,
-.stage[data-theme='retro_arcade'] .flap-wrap.is-locked .flap-board {
+.stage[data-theme='retro_arcade'] .flap-wrap.is-locked .flap-board,
+.stage[data-theme='sakura_pink'] .flap-wrap.is-locked .flap-board,
+.stage[data-theme='dynamic_pill'] .flap-wrap.is-locked .flap-board,
+.stage[data-theme='golden_ticket'] .flap-wrap.is-locked .flap-board,
+.stage[data-theme='broadcast_ribbon'] .flap-wrap.is-locked .flap-board {
   border-color: var(--t-winner-border);
   box-shadow: 0 0 24px var(--t-accent-glow), inset 0 0 12px var(--t-accent-soft);
 }
@@ -2068,7 +2264,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-half-top,
 .stage[data-theme='esports_carbon'] .flap-half-top,
 .stage[data-theme='studio_light'] .flap-half-top,
-.stage[data-theme='retro_arcade'] .flap-half-top {
+.stage[data-theme='retro_arcade'] .flap-half-top,
+.stage[data-theme='sakura_pink'] .flap-half-top,
+.stage[data-theme='dynamic_pill'] .flap-half-top,
+.stage[data-theme='golden_ticket'] .flap-half-top,
+.stage[data-theme='broadcast_ribbon'] .flap-half-top {
   background: var(--t-flap-bg-top);
 }
 
@@ -2076,7 +2276,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-half-bottom,
 .stage[data-theme='esports_carbon'] .flap-half-bottom,
 .stage[data-theme='studio_light'] .flap-half-bottom,
-.stage[data-theme='retro_arcade'] .flap-half-bottom {
+.stage[data-theme='retro_arcade'] .flap-half-bottom,
+.stage[data-theme='sakura_pink'] .flap-half-bottom,
+.stage[data-theme='dynamic_pill'] .flap-half-bottom,
+.stage[data-theme='golden_ticket'] .flap-half-bottom,
+.stage[data-theme='broadcast_ribbon'] .flap-half-bottom {
   background: var(--t-flap-bg-bottom);
 }
 
@@ -2084,7 +2288,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-text,
 .stage[data-theme='esports_carbon'] .flap-text,
 .stage[data-theme='studio_light'] .flap-text,
-.stage[data-theme='retro_arcade'] .flap-text {
+.stage[data-theme='retro_arcade'] .flap-text,
+.stage[data-theme='sakura_pink'] .flap-text,
+.stage[data-theme='dynamic_pill'] .flap-text,
+.stage[data-theme='golden_ticket'] .flap-text,
+.stage[data-theme='broadcast_ribbon'] .flap-text {
   font-family: var(--t-font-display);
   background: var(--t-text-grad);
   -webkit-background-clip: text;
@@ -2096,7 +2304,11 @@ body {
 .stage[data-theme='twitch_neon'] .flap-hinge,
 .stage[data-theme='esports_carbon'] .flap-hinge,
 .stage[data-theme='studio_light'] .flap-hinge,
-.stage[data-theme='retro_arcade'] .flap-hinge {
+.stage[data-theme='retro_arcade'] .flap-hinge,
+.stage[data-theme='sakura_pink'] .flap-hinge,
+.stage[data-theme='dynamic_pill'] .flap-hinge,
+.stage[data-theme='golden_ticket'] .flap-hinge,
+.stage[data-theme='broadcast_ribbon'] .flap-hinge {
   background: var(--t-flap-hinge);
 }
 
@@ -2105,7 +2317,11 @@ body {
 .stage[data-theme='twitch_neon'] .grid-tile,
 .stage[data-theme='esports_carbon'] .grid-tile,
 .stage[data-theme='studio_light'] .grid-tile,
-.stage[data-theme='retro_arcade'] .grid-tile {
+.stage[data-theme='retro_arcade'] .grid-tile,
+.stage[data-theme='sakura_pink'] .grid-tile,
+.stage[data-theme='dynamic_pill'] .grid-tile,
+.stage[data-theme='golden_ticket'] .grid-tile,
+.stage[data-theme='broadcast_ribbon'] .grid-tile {
   background: var(--t-tile-bg);
   border-color: var(--t-tile-border);
   border-radius: 8px;
@@ -2115,7 +2331,11 @@ body {
 .stage[data-theme='twitch_neon'] .grid-tile-name,
 .stage[data-theme='esports_carbon'] .grid-tile-name,
 .stage[data-theme='studio_light'] .grid-tile-name,
-.stage[data-theme='retro_arcade'] .grid-tile-name {
+.stage[data-theme='retro_arcade'] .grid-tile-name,
+.stage[data-theme='sakura_pink'] .grid-tile-name,
+.stage[data-theme='dynamic_pill'] .grid-tile-name,
+.stage[data-theme='golden_ticket'] .grid-tile-name,
+.stage[data-theme='broadcast_ribbon'] .grid-tile-name {
   font-family: var(--t-font-display);
   color: var(--t-tile-text);
   text-shadow: var(--t-text-shadow);
@@ -2125,7 +2345,11 @@ body {
 .stage[data-theme='twitch_neon'] .grid-tile.is-active,
 .stage[data-theme='esports_carbon'] .grid-tile.is-active,
 .stage[data-theme='studio_light'] .grid-tile.is-active,
-.stage[data-theme='retro_arcade'] .grid-tile.is-active {
+.stage[data-theme='retro_arcade'] .grid-tile.is-active,
+.stage[data-theme='sakura_pink'] .grid-tile.is-active,
+.stage[data-theme='dynamic_pill'] .grid-tile.is-active,
+.stage[data-theme='golden_ticket'] .grid-tile.is-active,
+.stage[data-theme='broadcast_ribbon'] .grid-tile.is-active {
   border-color: var(--t-winner-border);
   background: var(--t-tile-winner-bg);
   box-shadow: 0 0 18px var(--t-accent-glow), inset 0 0 10px var(--t-accent-soft);
@@ -2135,7 +2359,11 @@ body {
 .stage[data-theme='twitch_neon'] .grid-tile.is-trail,
 .stage[data-theme='esports_carbon'] .grid-tile.is-trail,
 .stage[data-theme='studio_light'] .grid-tile.is-trail,
-.stage[data-theme='retro_arcade'] .grid-tile.is-trail {
+.stage[data-theme='retro_arcade'] .grid-tile.is-trail,
+.stage[data-theme='sakura_pink'] .grid-tile.is-trail,
+.stage[data-theme='dynamic_pill'] .grid-tile.is-trail,
+.stage[data-theme='golden_ticket'] .grid-tile.is-trail,
+.stage[data-theme='broadcast_ribbon'] .grid-tile.is-trail {
   border-color: var(--t-accent-border);
   background: var(--t-accent-soft);
 }
@@ -2144,7 +2372,11 @@ body {
 .stage[data-theme='twitch_neon'] .grid-tile.is-eliminated,
 .stage[data-theme='esports_carbon'] .grid-tile.is-eliminated,
 .stage[data-theme='studio_light'] .grid-tile.is-eliminated,
-.stage[data-theme='retro_arcade'] .grid-tile.is-eliminated {
+.stage[data-theme='retro_arcade'] .grid-tile.is-eliminated,
+.stage[data-theme='sakura_pink'] .grid-tile.is-eliminated,
+.stage[data-theme='dynamic_pill'] .grid-tile.is-eliminated,
+.stage[data-theme='golden_ticket'] .grid-tile.is-eliminated,
+.stage[data-theme='broadcast_ribbon'] .grid-tile.is-eliminated {
   background: var(--t-elim-bg);
 }
 
@@ -2152,7 +2384,11 @@ body {
 .stage[data-theme='twitch_neon'] .grid-tile.is-eliminated::after,
 .stage[data-theme='esports_carbon'] .grid-tile.is-eliminated::after,
 .stage[data-theme='studio_light'] .grid-tile.is-eliminated::after,
-.stage[data-theme='retro_arcade'] .grid-tile.is-eliminated::after {
+.stage[data-theme='retro_arcade'] .grid-tile.is-eliminated::after,
+.stage[data-theme='sakura_pink'] .grid-tile.is-eliminated::after,
+.stage[data-theme='dynamic_pill'] .grid-tile.is-eliminated::after,
+.stage[data-theme='golden_ticket'] .grid-tile.is-eliminated::after,
+.stage[data-theme='broadcast_ribbon'] .grid-tile.is-eliminated::after {
   background: var(--t-accent);
   opacity: 0.72;
 }
@@ -2161,7 +2397,11 @@ body {
 .stage[data-theme='twitch_neon'] .grid-tile.is-winner,
 .stage[data-theme='esports_carbon'] .grid-tile.is-winner,
 .stage[data-theme='studio_light'] .grid-tile.is-winner,
-.stage[data-theme='retro_arcade'] .grid-tile.is-winner {
+.stage[data-theme='retro_arcade'] .grid-tile.is-winner,
+.stage[data-theme='sakura_pink'] .grid-tile.is-winner,
+.stage[data-theme='dynamic_pill'] .grid-tile.is-winner,
+.stage[data-theme='golden_ticket'] .grid-tile.is-winner,
+.stage[data-theme='broadcast_ribbon'] .grid-tile.is-winner {
   border-color: var(--t-winner-border);
   background: var(--t-tile-winner-bg);
   box-shadow: 0 0 26px var(--t-accent-glow), inset 0 0 14px var(--t-accent-soft);
@@ -2172,7 +2412,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-telemetry,
 .stage[data-theme='esports_carbon'] .decrypt-telemetry,
 .stage[data-theme='studio_light'] .decrypt-telemetry,
-.stage[data-theme='retro_arcade'] .decrypt-telemetry {
+.stage[data-theme='retro_arcade'] .decrypt-telemetry,
+.stage[data-theme='sakura_pink'] .decrypt-telemetry,
+.stage[data-theme='dynamic_pill'] .decrypt-telemetry,
+.stage[data-theme='golden_ticket'] .decrypt-telemetry,
+.stage[data-theme='broadcast_ribbon'] .decrypt-telemetry {
   color: var(--t-text-dim);
 }
 
@@ -2180,7 +2424,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-scan-track,
 .stage[data-theme='esports_carbon'] .decrypt-scan-track,
 .stage[data-theme='studio_light'] .decrypt-scan-track,
-.stage[data-theme='retro_arcade'] .decrypt-scan-track {
+.stage[data-theme='retro_arcade'] .decrypt-scan-track,
+.stage[data-theme='sakura_pink'] .decrypt-scan-track,
+.stage[data-theme='dynamic_pill'] .decrypt-scan-track,
+.stage[data-theme='golden_ticket'] .decrypt-scan-track,
+.stage[data-theme='broadcast_ribbon'] .decrypt-scan-track {
   background: var(--t-track-bg);
 }
 
@@ -2188,7 +2436,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-scan-bar,
 .stage[data-theme='esports_carbon'] .decrypt-scan-bar,
 .stage[data-theme='studio_light'] .decrypt-scan-bar,
-.stage[data-theme='retro_arcade'] .decrypt-scan-bar {
+.stage[data-theme='retro_arcade'] .decrypt-scan-bar,
+.stage[data-theme='sakura_pink'] .decrypt-scan-bar,
+.stage[data-theme='dynamic_pill'] .decrypt-scan-bar,
+.stage[data-theme='golden_ticket'] .decrypt-scan-bar,
+.stage[data-theme='broadcast_ribbon'] .decrypt-scan-bar {
   background: var(--t-progress-grad);
 }
 
@@ -2196,7 +2448,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-word,
 .stage[data-theme='esports_carbon'] .decrypt-word,
 .stage[data-theme='studio_light'] .decrypt-word,
-.stage[data-theme='retro_arcade'] .decrypt-word {
+.stage[data-theme='retro_arcade'] .decrypt-word,
+.stage[data-theme='sakura_pink'] .decrypt-word,
+.stage[data-theme='dynamic_pill'] .decrypt-word,
+.stage[data-theme='golden_ticket'] .decrypt-word,
+.stage[data-theme='broadcast_ribbon'] .decrypt-word {
   font-family: var(--t-font-display);
 }
 
@@ -2204,7 +2460,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-char,
 .stage[data-theme='esports_carbon'] .decrypt-char,
 .stage[data-theme='studio_light'] .decrypt-char,
-.stage[data-theme='retro_arcade'] .decrypt-char {
+.stage[data-theme='retro_arcade'] .decrypt-char,
+.stage[data-theme='sakura_pink'] .decrypt-char,
+.stage[data-theme='dynamic_pill'] .decrypt-char,
+.stage[data-theme='golden_ticket'] .decrypt-char,
+.stage[data-theme='broadcast_ribbon'] .decrypt-char {
   color: var(--t-accent);
   text-shadow: 0 0 10px var(--t-accent-glow);
 }
@@ -2213,7 +2473,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-char.is-alt,
 .stage[data-theme='esports_carbon'] .decrypt-char.is-alt,
 .stage[data-theme='studio_light'] .decrypt-char.is-alt,
-.stage[data-theme='retro_arcade'] .decrypt-char.is-alt {
+.stage[data-theme='retro_arcade'] .decrypt-char.is-alt,
+.stage[data-theme='sakura_pink'] .decrypt-char.is-alt,
+.stage[data-theme='dynamic_pill'] .decrypt-char.is-alt,
+.stage[data-theme='golden_ticket'] .decrypt-char.is-alt,
+.stage[data-theme='broadcast_ribbon'] .decrypt-char.is-alt {
   color: var(--t-scan-alt);
   text-shadow: none;
 }
@@ -2222,7 +2486,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-char.is-char-locked,
 .stage[data-theme='esports_carbon'] .decrypt-char.is-char-locked,
 .stage[data-theme='studio_light'] .decrypt-char.is-char-locked,
-.stage[data-theme='retro_arcade'] .decrypt-char.is-char-locked {
+.stage[data-theme='retro_arcade'] .decrypt-char.is-char-locked,
+.stage[data-theme='sakura_pink'] .decrypt-char.is-char-locked,
+.stage[data-theme='dynamic_pill'] .decrypt-char.is-char-locked,
+.stage[data-theme='golden_ticket'] .decrypt-char.is-char-locked,
+.stage[data-theme='broadcast_ribbon'] .decrypt-char.is-char-locked {
   background: var(--t-text-grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -2234,7 +2502,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-sweep,
 .stage[data-theme='esports_carbon'] .decrypt-sweep,
 .stage[data-theme='studio_light'] .decrypt-sweep,
-.stage[data-theme='retro_arcade'] .decrypt-sweep {
+.stage[data-theme='retro_arcade'] .decrypt-sweep,
+.stage[data-theme='sakura_pink'] .decrypt-sweep,
+.stage[data-theme='dynamic_pill'] .decrypt-sweep,
+.stage[data-theme='golden_ticket'] .decrypt-sweep,
+.stage[data-theme='broadcast_ribbon'] .decrypt-sweep {
   background: var(--t-lock-flash-bg);
 }
 
@@ -2242,7 +2514,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-status,
 .stage[data-theme='esports_carbon'] .decrypt-status,
 .stage[data-theme='studio_light'] .decrypt-status,
-.stage[data-theme='retro_arcade'] .decrypt-status {
+.stage[data-theme='retro_arcade'] .decrypt-status,
+.stage[data-theme='sakura_pink'] .decrypt-status,
+.stage[data-theme='dynamic_pill'] .decrypt-status,
+.stage[data-theme='golden_ticket'] .decrypt-status,
+.stage[data-theme='broadcast_ribbon'] .decrypt-status {
   color: var(--t-accent);
 }
 
@@ -2250,7 +2526,11 @@ body {
 .stage[data-theme='twitch_neon'] .decrypt-stage.is-locked .decrypt-status,
 .stage[data-theme='esports_carbon'] .decrypt-stage.is-locked .decrypt-status,
 .stage[data-theme='studio_light'] .decrypt-stage.is-locked .decrypt-status,
-.stage[data-theme='retro_arcade'] .decrypt-stage.is-locked .decrypt-status {
+.stage[data-theme='retro_arcade'] .decrypt-stage.is-locked .decrypt-status,
+.stage[data-theme='sakura_pink'] .decrypt-stage.is-locked .decrypt-status,
+.stage[data-theme='dynamic_pill'] .decrypt-stage.is-locked .decrypt-status,
+.stage[data-theme='golden_ticket'] .decrypt-stage.is-locked .decrypt-status,
+.stage[data-theme='broadcast_ribbon'] .decrypt-stage.is-locked .decrypt-status {
   color: var(--t-text-main);
   text-shadow: 0 0 10px var(--t-accent-glow);
 }
@@ -2260,7 +2540,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-ruler,
 .stage[data-theme='esports_carbon'] .tactical-ruler,
 .stage[data-theme='studio_light'] .tactical-ruler,
-.stage[data-theme='retro_arcade'] .tactical-ruler {
+.stage[data-theme='retro_arcade'] .tactical-ruler,
+.stage[data-theme='sakura_pink'] .tactical-ruler,
+.stage[data-theme='dynamic_pill'] .tactical-ruler,
+.stage[data-theme='golden_ticket'] .tactical-ruler,
+.stage[data-theme='broadcast_ribbon'] .tactical-ruler {
   border-bottom-color: var(--t-tile-border);
 }
 
@@ -2268,7 +2552,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-ruler::after,
 .stage[data-theme='esports_carbon'] .tactical-ruler::after,
 .stage[data-theme='studio_light'] .tactical-ruler::after,
-.stage[data-theme='retro_arcade'] .tactical-ruler::after {
+.stage[data-theme='retro_arcade'] .tactical-ruler::after,
+.stage[data-theme='sakura_pink'] .tactical-ruler::after,
+.stage[data-theme='dynamic_pill'] .tactical-ruler::after,
+.stage[data-theme='golden_ticket'] .tactical-ruler::after,
+.stage[data-theme='broadcast_ribbon'] .tactical-ruler::after {
   background: var(--t-accent);
   box-shadow: 0 0 8px var(--t-accent-glow);
 }
@@ -2277,7 +2565,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-ruler-track,
 .stage[data-theme='esports_carbon'] .tactical-ruler-track,
 .stage[data-theme='studio_light'] .tactical-ruler-track,
-.stage[data-theme='retro_arcade'] .tactical-ruler-track {
+.stage[data-theme='retro_arcade'] .tactical-ruler-track,
+.stage[data-theme='sakura_pink'] .tactical-ruler-track,
+.stage[data-theme='dynamic_pill'] .tactical-ruler-track,
+.stage[data-theme='golden_ticket'] .tactical-ruler-track,
+.stage[data-theme='broadcast_ribbon'] .tactical-ruler-track {
   color: var(--t-text-muted);
 }
 
@@ -2285,7 +2577,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-ring,
 .stage[data-theme='esports_carbon'] .tactical-ring,
 .stage[data-theme='studio_light'] .tactical-ring,
-.stage[data-theme='retro_arcade'] .tactical-ring {
+.stage[data-theme='retro_arcade'] .tactical-ring,
+.stage[data-theme='sakura_pink'] .tactical-ring,
+.stage[data-theme='dynamic_pill'] .tactical-ring,
+.stage[data-theme='golden_ticket'] .tactical-ring,
+.stage[data-theme='broadcast_ribbon'] .tactical-ring {
   border-color: var(--t-accent-border);
 }
 
@@ -2293,7 +2589,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-stage.is-locked .tactical-ring,
 .stage[data-theme='esports_carbon'] .tactical-stage.is-locked .tactical-ring,
 .stage[data-theme='studio_light'] .tactical-stage.is-locked .tactical-ring,
-.stage[data-theme='retro_arcade'] .tactical-stage.is-locked .tactical-ring {
+.stage[data-theme='retro_arcade'] .tactical-stage.is-locked .tactical-ring,
+.stage[data-theme='sakura_pink'] .tactical-stage.is-locked .tactical-ring,
+.stage[data-theme='dynamic_pill'] .tactical-stage.is-locked .tactical-ring,
+.stage[data-theme='golden_ticket'] .tactical-stage.is-locked .tactical-ring,
+.stage[data-theme='broadcast_ribbon'] .tactical-stage.is-locked .tactical-ring {
   border-color: var(--t-accent-2);
   box-shadow: 0 0 22px var(--t-accent-glow);
 }
@@ -2302,7 +2602,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-bracket,
 .stage[data-theme='esports_carbon'] .tactical-bracket,
 .stage[data-theme='studio_light'] .tactical-bracket,
-.stage[data-theme='retro_arcade'] .tactical-bracket {
+.stage[data-theme='retro_arcade'] .tactical-bracket,
+.stage[data-theme='sakura_pink'] .tactical-bracket,
+.stage[data-theme='dynamic_pill'] .tactical-bracket,
+.stage[data-theme='golden_ticket'] .tactical-bracket,
+.stage[data-theme='broadcast_ribbon'] .tactical-bracket {
   border-color: var(--t-accent);
 }
 
@@ -2310,7 +2614,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-stage.is-locked .tactical-bracket,
 .stage[data-theme='esports_carbon'] .tactical-stage.is-locked .tactical-bracket,
 .stage[data-theme='studio_light'] .tactical-stage.is-locked .tactical-bracket,
-.stage[data-theme='retro_arcade'] .tactical-stage.is-locked .tactical-bracket {
+.stage[data-theme='retro_arcade'] .tactical-stage.is-locked .tactical-bracket,
+.stage[data-theme='sakura_pink'] .tactical-stage.is-locked .tactical-bracket,
+.stage[data-theme='dynamic_pill'] .tactical-stage.is-locked .tactical-bracket,
+.stage[data-theme='golden_ticket'] .tactical-stage.is-locked .tactical-bracket,
+.stage[data-theme='broadcast_ribbon'] .tactical-stage.is-locked .tactical-bracket {
   border-color: var(--t-pointer);
   filter: drop-shadow(0 0 8px var(--t-accent-glow));
 }
@@ -2319,7 +2627,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-name,
 .stage[data-theme='esports_carbon'] .tactical-name,
 .stage[data-theme='studio_light'] .tactical-name,
-.stage[data-theme='retro_arcade'] .tactical-name {
+.stage[data-theme='retro_arcade'] .tactical-name,
+.stage[data-theme='sakura_pink'] .tactical-name,
+.stage[data-theme='dynamic_pill'] .tactical-name,
+.stage[data-theme='golden_ticket'] .tactical-name,
+.stage[data-theme='broadcast_ribbon'] .tactical-name {
   font-family: var(--t-font-display);
   background: var(--t-text-grad);
   -webkit-background-clip: text;
@@ -2332,7 +2644,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-name.is-glitch,
 .stage[data-theme='esports_carbon'] .tactical-name.is-glitch,
 .stage[data-theme='studio_light'] .tactical-name.is-glitch,
-.stage[data-theme='retro_arcade'] .tactical-name.is-glitch {
+.stage[data-theme='retro_arcade'] .tactical-name.is-glitch,
+.stage[data-theme='sakura_pink'] .tactical-name.is-glitch,
+.stage[data-theme='dynamic_pill'] .tactical-name.is-glitch,
+.stage[data-theme='golden_ticket'] .tactical-name.is-glitch,
+.stage[data-theme='broadcast_ribbon'] .tactical-name.is-glitch {
   filter: drop-shadow(-3px 0 0 var(--t-accent)) drop-shadow(3px 0 0 var(--t-accent-2));
 }
 
@@ -2340,7 +2656,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-laser,
 .stage[data-theme='esports_carbon'] .tactical-laser,
 .stage[data-theme='studio_light'] .tactical-laser,
-.stage[data-theme='retro_arcade'] .tactical-laser {
+.stage[data-theme='retro_arcade'] .tactical-laser,
+.stage[data-theme='sakura_pink'] .tactical-laser,
+.stage[data-theme='dynamic_pill'] .tactical-laser,
+.stage[data-theme='golden_ticket'] .tactical-laser,
+.stage[data-theme='broadcast_ribbon'] .tactical-laser {
   background: linear-gradient(90deg, transparent, var(--t-accent), var(--t-accent-2), var(--t-accent), transparent);
 }
 
@@ -2348,7 +2668,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-telemetry,
 .stage[data-theme='esports_carbon'] .tactical-telemetry,
 .stage[data-theme='studio_light'] .tactical-telemetry,
-.stage[data-theme='retro_arcade'] .tactical-telemetry {
+.stage[data-theme='retro_arcade'] .tactical-telemetry,
+.stage[data-theme='sakura_pink'] .tactical-telemetry,
+.stage[data-theme='dynamic_pill'] .tactical-telemetry,
+.stage[data-theme='golden_ticket'] .tactical-telemetry,
+.stage[data-theme='broadcast_ribbon'] .tactical-telemetry {
   color: var(--t-text-dim);
 }
 
@@ -2356,7 +2680,11 @@ body {
 .stage[data-theme='twitch_neon'] .tactical-stage.is-locked .tactical-telemetry,
 .stage[data-theme='esports_carbon'] .tactical-stage.is-locked .tactical-telemetry,
 .stage[data-theme='studio_light'] .tactical-stage.is-locked .tactical-telemetry,
-.stage[data-theme='retro_arcade'] .tactical-stage.is-locked .tactical-telemetry {
+.stage[data-theme='retro_arcade'] .tactical-stage.is-locked .tactical-telemetry,
+.stage[data-theme='sakura_pink'] .tactical-stage.is-locked .tactical-telemetry,
+.stage[data-theme='dynamic_pill'] .tactical-stage.is-locked .tactical-telemetry,
+.stage[data-theme='golden_ticket'] .tactical-stage.is-locked .tactical-telemetry,
+.stage[data-theme='broadcast_ribbon'] .tactical-stage.is-locked .tactical-telemetry {
   color: var(--t-accent);
 }
 
@@ -2365,7 +2693,11 @@ body {
 .stage[data-theme='twitch_neon'] .winner-name,
 .stage[data-theme='esports_carbon'] .winner-name,
 .stage[data-theme='studio_light'] .winner-name,
-.stage[data-theme='retro_arcade'] .winner-name {
+.stage[data-theme='retro_arcade'] .winner-name,
+.stage[data-theme='sakura_pink'] .winner-name,
+.stage[data-theme='dynamic_pill'] .winner-name,
+.stage[data-theme='golden_ticket'] .winner-name,
+.stage[data-theme='broadcast_ribbon'] .winner-name {
   font-family: var(--t-font-display);
   background: var(--t-text-grad);
   -webkit-background-clip: text;
@@ -2378,7 +2710,11 @@ body {
 .stage[data-theme='twitch_neon'] .role-badge,
 .stage[data-theme='esports_carbon'] .role-badge,
 .stage[data-theme='studio_light'] .role-badge,
-.stage[data-theme='retro_arcade'] .role-badge {
+.stage[data-theme='retro_arcade'] .role-badge,
+.stage[data-theme='sakura_pink'] .role-badge,
+.stage[data-theme='dynamic_pill'] .role-badge,
+.stage[data-theme='golden_ticket'] .role-badge,
+.stage[data-theme='broadcast_ribbon'] .role-badge {
   border-color: var(--t-badge-border);
   border-radius: 4px;
 }
@@ -2387,7 +2723,11 @@ body {
 .stage[data-theme='twitch_neon'] .status-badge,
 .stage[data-theme='esports_carbon'] .status-badge,
 .stage[data-theme='studio_light'] .status-badge,
-.stage[data-theme='retro_arcade'] .status-badge {
+.stage[data-theme='retro_arcade'] .status-badge,
+.stage[data-theme='sakura_pink'] .status-badge,
+.stage[data-theme='dynamic_pill'] .status-badge,
+.stage[data-theme='golden_ticket'] .status-badge,
+.stage[data-theme='broadcast_ribbon'] .status-badge {
   font-family: var(--t-font-header);
   background: var(--t-status-bg);
   border-color: var(--t-status-border);
@@ -2400,7 +2740,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-replied .status-badge,
 .stage[data-theme='esports_carbon'] .card.state-replied .status-badge,
 .stage[data-theme='studio_light'] .card.state-replied .status-badge,
-.stage[data-theme='retro_arcade'] .card.state-replied .status-badge {
+.stage[data-theme='retro_arcade'] .card.state-replied .status-badge,
+.stage[data-theme='sakura_pink'] .card.state-replied .status-badge,
+.stage[data-theme='dynamic_pill'] .card.state-replied .status-badge,
+.stage[data-theme='golden_ticket'] .card.state-replied .status-badge,
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .status-badge {
   background: var(--t-replied-bg);
   border-color: var(--t-replied-border);
   color: var(--t-replied-status-text);
@@ -2410,7 +2754,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-timeout .status-badge,
 .stage[data-theme='esports_carbon'] .card.state-timeout .status-badge,
 .stage[data-theme='studio_light'] .card.state-timeout .status-badge,
-.stage[data-theme='retro_arcade'] .card.state-timeout .status-badge {
+.stage[data-theme='retro_arcade'] .card.state-timeout .status-badge,
+.stage[data-theme='sakura_pink'] .card.state-timeout .status-badge,
+.stage[data-theme='dynamic_pill'] .card.state-timeout .status-badge,
+.stage[data-theme='golden_ticket'] .card.state-timeout .status-badge,
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout .status-badge {
   background: var(--t-timeout-bg);
   border-color: var(--t-timeout-border);
   color: var(--t-timeout-text);
@@ -2420,7 +2768,11 @@ body {
 .stage[data-theme='twitch_neon'] .progress-wrap,
 .stage[data-theme='esports_carbon'] .progress-wrap,
 .stage[data-theme='studio_light'] .progress-wrap,
-.stage[data-theme='retro_arcade'] .progress-wrap {
+.stage[data-theme='retro_arcade'] .progress-wrap,
+.stage[data-theme='sakura_pink'] .progress-wrap,
+.stage[data-theme='dynamic_pill'] .progress-wrap,
+.stage[data-theme='golden_ticket'] .progress-wrap,
+.stage[data-theme='broadcast_ribbon'] .progress-wrap {
   height: 5px;
   background: var(--t-track-bg);
 }
@@ -2429,7 +2781,11 @@ body {
 .stage[data-theme='twitch_neon'] .progress-bar,
 .stage[data-theme='esports_carbon'] .progress-bar,
 .stage[data-theme='studio_light'] .progress-bar,
-.stage[data-theme='retro_arcade'] .progress-bar {
+.stage[data-theme='retro_arcade'] .progress-bar,
+.stage[data-theme='sakura_pink'] .progress-bar,
+.stage[data-theme='dynamic_pill'] .progress-bar,
+.stage[data-theme='golden_ticket'] .progress-bar,
+.stage[data-theme='broadcast_ribbon'] .progress-bar {
   background: var(--t-progress-grad);
 }
 
@@ -2437,7 +2793,11 @@ body {
 .stage[data-theme='twitch_neon'] .card.state-replied .progress-bar,
 .stage[data-theme='esports_carbon'] .card.state-replied .progress-bar,
 .stage[data-theme='studio_light'] .card.state-replied .progress-bar,
-.stage[data-theme='retro_arcade'] .card.state-replied .progress-bar {
+.stage[data-theme='retro_arcade'] .card.state-replied .progress-bar,
+.stage[data-theme='sakura_pink'] .card.state-replied .progress-bar,
+.stage[data-theme='dynamic_pill'] .card.state-replied .progress-bar,
+.stage[data-theme='golden_ticket'] .card.state-replied .progress-bar,
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .progress-bar {
   background: linear-gradient(90deg, #16a34a, #4ade80);
 }
 
@@ -2445,7 +2805,11 @@ body {
 .stage[data-theme='twitch_neon'] .reply-box,
 .stage[data-theme='esports_carbon'] .reply-box,
 .stage[data-theme='studio_light'] .reply-box,
-.stage[data-theme='retro_arcade'] .reply-box {
+.stage[data-theme='retro_arcade'] .reply-box,
+.stage[data-theme='sakura_pink'] .reply-box,
+.stage[data-theme='dynamic_pill'] .reply-box,
+.stage[data-theme='golden_ticket'] .reply-box,
+.stage[data-theme='broadcast_ribbon'] .reply-box {
   background: var(--t-replied-bg);
   border-color: var(--t-replied-border);
   border-left: 3px solid var(--t-replied-accent);
@@ -2456,7 +2820,11 @@ body {
 .stage[data-theme='twitch_neon'] .reply-text,
 .stage[data-theme='esports_carbon'] .reply-text,
 .stage[data-theme='studio_light'] .reply-text,
-.stage[data-theme='retro_arcade'] .reply-text {
+.stage[data-theme='retro_arcade'] .reply-text,
+.stage[data-theme='sakura_pink'] .reply-text,
+.stage[data-theme='dynamic_pill'] .reply-text,
+.stage[data-theme='golden_ticket'] .reply-text,
+.stage[data-theme='broadcast_ribbon'] .reply-text {
   color: var(--t-replied-text);
 }
 
@@ -2829,7 +3197,550 @@ body {
 }
 
 /* ---------------------------------------------------------------------
- * Theme 6: Clean Minimal (`clean_minimal`) — pure floating outlined text
+ * Theme 6: Sakura Pink (`sakura_pink`)
+ * --------------------------------------------------------------------- */
+.stage[data-theme='sakura_pink'] {
+  --t-font-display: 'Montserrat', 'Inter', 'Segoe UI', sans-serif;
+  --t-radius: 20px;
+  --t-accent: #ec4899;
+  --t-accent-2: #f472b6;
+  --t-accent-soft: rgba(236, 72, 153, 0.14);
+  --t-accent-glow: rgba(236, 72, 153, 0.36);
+  --t-accent-border: rgba(236, 72, 153, 0.72);
+  --t-pointer: #db2777;
+  --t-surface:
+    radial-gradient(ellipse 300px 150px at 12% 0%, rgba(244, 114, 182, 0.32), transparent 72%),
+    radial-gradient(ellipse 280px 140px at 92% 100%, rgba(251, 113, 133, 0.28), transparent 72%),
+    linear-gradient(155deg, #fff5f8 0%, #ffe4ee 52%, #ffd1e3 100%);
+  --t-card-border: 1.5px solid rgba(244, 114, 182, 0.65);
+  --t-card-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0 rgba(236, 72, 153, 0.14),
+    0 0 26px rgba(244, 114, 182, 0.28),
+    0 18px 38px rgba(131, 24, 67, 0.28);
+  --t-header-bg: linear-gradient(135deg, #f472b6 0%, #ec4899 55%, #db2777 100%);
+  --t-header-border: 1px solid rgba(255, 255, 255, 0.65);
+  --t-header-color: #ffffff;
+  --t-header-shadow: 0 4px 14px rgba(236, 72, 153, 0.38);
+  --t-header-line: rgba(236, 72, 153, 0.42);
+  --t-dot-color: #ffe4f0;
+  --t-footer-bar: linear-gradient(90deg, rgba(244, 114, 182, 0.15), #f472b6, #ec4899, #fb7185, rgba(244, 114, 182, 0.15));
+  --t-text-main: #500724;
+  --t-text-grad: linear-gradient(180deg, #500724 0%, #831843 62%, #be185d 100%);
+  --t-text-shadow: 0 1px 0 rgba(255, 255, 255, 0.72);
+  --t-text-dim: #9d174d;
+  --t-text-muted: #be185d;
+  --t-tile-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 232, 242, 0.96));
+  --t-tile-border: rgba(244, 114, 182, 0.48);
+  --t-tile-text: #500724;
+  --t-tile-winner-bg: linear-gradient(135deg, #fbcfe8 0%, #f9a8d4 52%, #f472b6 100%);
+  --t-viewport-bg: rgba(244, 114, 182, 0.14);
+  --t-viewport-fade: rgba(255, 230, 240, 0.96);
+  --t-status-bg: rgba(255, 255, 255, 0.72);
+  --t-status-border: rgba(236, 72, 153, 0.52);
+  --t-status-text: #9d174d;
+  --t-track-bg: rgba(236, 72, 153, 0.2);
+  --t-progress-grad: linear-gradient(90deg, #f472b6, #ec4899, #fb7185);
+  --t-replied-accent: #16a34a;
+  --t-replied-bg: #ecfdf5;
+  --t-replied-border: #86efac;
+  --t-replied-text: #14532d;
+  --t-replied-status-text: #15803d;
+  --t-timeout-accent: #d97706;
+  --t-timeout-bg: #fffbeb;
+  --t-timeout-border: #fcd34d;
+  --t-timeout-text: #92400e;
+  --t-flap-bg-top: linear-gradient(180deg, #fff7fa 0%, #ffe6f0 100%);
+  --t-flap-bg-bottom: linear-gradient(180deg, #ffd6e7 0%, #fff0f6 100%);
+  --t-flap-board-bg: #f9c6db;
+  --t-flap-border: rgba(236, 72, 153, 0.55);
+  --t-flap-hinge: linear-gradient(180deg, rgba(131, 24, 67, 0.28), rgba(255, 255, 255, 0.88), rgba(131, 24, 67, 0.28));
+  --t-elim-bg: rgba(255, 241, 246, 0.65);
+  --t-scan-alt: #c0266a;
+  --t-sweep-mid: rgba(244, 114, 182, 0.52);
+  --t-winner-border: #db2777;
+  --t-badge-border: rgba(131, 24, 67, 0.16);
+  --t-idle-tag-bg: linear-gradient(135deg, #f472b6, #ec4899);
+  --t-idle-tag-text: #ffffff;
+}
+
+.stage[data-theme='sakura_pink'] .card-decor {
+  background:
+    radial-gradient(circle at 26px 26px, rgba(255, 255, 255, 0.85) 0 3px, transparent 4px),
+    radial-gradient(circle at 40px 18px, rgba(244, 114, 182, 0.45) 0 2px, transparent 3px),
+    radial-gradient(circle at calc(100% - 26px) 26px, rgba(255, 255, 255, 0.85) 0 3px, transparent 4px),
+    radial-gradient(circle at calc(100% - 40px) 18px, rgba(244, 114, 182, 0.45) 0 2px, transparent 3px),
+    radial-gradient(circle at 28px calc(100% - 22px), rgba(244, 114, 182, 0.35) 0 2.5px, transparent 3.5px),
+    radial-gradient(circle at calc(100% - 28px) calc(100% - 22px), rgba(244, 114, 182, 0.35) 0 2.5px, transparent 3.5px),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.08) 28%, transparent 50%),
+    linear-gradient(90deg, #f9a8d4 0%, #ec4899 50%, #fb7185 100%) top / 100% 3.5px no-repeat;
+}
+
+.stage[data-theme='sakura_pink'] .reel-item.is-center,
+.stage[data-theme='sakura_pink'] .winner-name,
+.stage[data-theme='sakura_pink'] .tactical-name,
+.stage[data-theme='sakura_pink'] .decrypt-char.is-char-locked {
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.85));
+}
+
+.stage[data-theme='sakura_pink'] .case-tile,
+.stage[data-theme='sakura_pink'] .grid-tile {
+  border-radius: 10px;
+}
+
+.stage[data-theme='sakura_pink'] .case-tile {
+  box-shadow: 0 3px 10px rgba(190, 24, 93, 0.12);
+}
+
+.stage[data-theme='sakura_pink'] .case-tile.is-winner .case-tile-name,
+.stage[data-theme='sakura_pink'] .grid-tile.is-active .grid-tile-name,
+.stage[data-theme='sakura_pink'] .grid-tile.is-winner .grid-tile-name {
+  color: #500724;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.stage[data-theme='sakura_pink'] .flap-board {
+  box-shadow: 0 8px 20px rgba(157, 23, 77, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.stage[data-theme='sakura_pink'] .flap-half-top {
+  border-bottom-color: rgba(157, 23, 77, 0.18);
+}
+
+.stage[data-theme='sakura_pink'] .flap-half-bottom {
+  border-top-color: rgba(255, 255, 255, 0.92);
+}
+
+.stage[data-theme='sakura_pink'] .decrypt-char {
+  text-shadow: none;
+}
+
+.stage[data-theme='sakura_pink'] .decrypt-stage.is-locked .decrypt-status {
+  color: #be185d;
+  text-shadow: none;
+}
+
+.stage[data-theme='sakura_pink'] .footer-ornament-bar {
+  width: 196px;
+  height: 3.5px;
+  box-shadow: 0 0 10px rgba(244, 114, 182, 0.55);
+}
+
+.stage[data-theme='sakura_pink'] .test-badge {
+  background: rgba(157, 23, 77, 0.9);
+  border-color: rgba(244, 114, 182, 0.85);
+  color: #ffe4f0;
+  border-radius: 999px;
+}
+
+/* ---------------------------------------------------------------------
+ * Theme 7: Dynamic Island Pill (`dynamic_pill`)
+ * --------------------------------------------------------------------- */
+.stage[data-theme='dynamic_pill'] {
+  --t-font-display: 'Inter', 'Montserrat', 'Segoe UI', sans-serif;
+  --t-radius: 122px;
+  --t-accent: #10b981;
+  --t-accent-2: #06b6d4;
+  --t-accent-soft: rgba(16, 185, 129, 0.16);
+  --t-accent-glow: rgba(16, 185, 129, 0.42);
+  --t-accent-border: rgba(52, 211, 153, 0.72);
+  --t-pointer: #34d399;
+  --t-surface:
+    radial-gradient(ellipse 360px 140px at 18% 0%, rgba(16, 185, 129, 0.2), transparent 70%),
+    radial-gradient(ellipse 340px 140px at 84% 100%, rgba(6, 182, 212, 0.22), transparent 70%),
+    linear-gradient(170deg, #0b1017 0%, #070a0f 55%, #091119 100%);
+  --t-card-border: 1.5px solid rgba(52, 211, 153, 0.46);
+  --t-card-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 rgba(6, 182, 212, 0.22),
+    0 0 0 4px rgba(7, 10, 15, 0.72),
+    0 0 0 5.5px rgba(16, 185, 129, 0.26),
+    0 18px 40px rgba(0, 0, 0, 0.68);
+  --t-header-bg: rgba(16, 185, 129, 0.14);
+  --t-header-border: 1px solid rgba(52, 211, 153, 0.42);
+  --t-header-color: #ecfdf5;
+  --t-header-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+  --t-header-line: rgba(52, 211, 153, 0.34);
+  --t-dot-color: #34d399;
+  --t-footer-bar: linear-gradient(90deg, #10b981, #22d3ee, #10b981);
+  --t-text-main: #f8fafc;
+  --t-text-grad: linear-gradient(180deg, #ffffff 0%, #ecfdf5 62%, #99f6e4 100%);
+  --t-tile-bg: linear-gradient(180deg, rgba(22, 32, 44, 0.92), rgba(11, 17, 25, 0.96));
+  --t-tile-border: rgba(52, 211, 153, 0.26);
+  --t-tile-winner-bg: linear-gradient(135deg, rgba(16, 185, 129, 0.44), rgba(6, 182, 212, 0.36));
+  --t-viewport-bg: rgba(255, 255, 255, 0.04);
+  --t-viewport-fade: rgba(8, 12, 18, 0.96);
+  --t-status-bg: rgba(16, 185, 129, 0.16);
+  --t-status-border: rgba(52, 211, 153, 0.56);
+  --t-status-text: #d1fae5;
+  --t-progress-grad: linear-gradient(90deg, #10b981, #22d3ee);
+  --t-flap-bg-top: linear-gradient(180deg, #192432 0%, #101822 100%);
+  --t-flap-bg-bottom: linear-gradient(180deg, #0b1118 0%, #15202c 100%);
+  --t-flap-board-bg: #070b10;
+  --t-flap-border: rgba(52, 211, 153, 0.36);
+  --t-winner-border: #34d399;
+  --t-idle-tag-bg: linear-gradient(135deg, #10b981, #06b6d4);
+  --t-idle-tag-text: #042f2e;
+}
+
+.stage[data-theme='dynamic_pill'] .hud-wrap {
+  padding: 24px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage[data-theme='dynamic_pill'] .card {
+  height: 244px;
+  border-radius: 122px;
+  padding: 12px 46px 10px;
+  overflow: hidden;
+}
+
+.stage[data-theme='dynamic_pill'] .card-decor {
+  border-radius: 122px;
+  background:
+    radial-gradient(ellipse 74% 38% at 50% 0%, rgba(255, 255, 255, 0.13), transparent 70%),
+    radial-gradient(ellipse 60% 24% at 50% 100%, rgba(6, 182, 212, 0.14), transparent 75%);
+  box-shadow: inset 0 0 0 1px rgba(52, 211, 153, 0.18);
+}
+
+.stage[data-theme='dynamic_pill'] .card-header {
+  padding: 0 36px;
+}
+
+.stage[data-theme='dynamic_pill'] .test-badge {
+  right: 36px;
+  border-radius: 999px;
+}
+
+.stage[data-theme='dynamic_pill'] .case-viewport {
+  border-radius: 56px;
+}
+
+.stage[data-theme='dynamic_pill'] .case-tile,
+.stage[data-theme='dynamic_pill'] .grid-tile {
+  border-radius: 16px;
+}
+
+.stage[data-theme='dynamic_pill'] .flap-board {
+  border-radius: 18px;
+}
+
+.stage[data-theme='dynamic_pill'] .reply-box {
+  border-radius: 999px;
+  border-left-width: 1px;
+  padding: 4px 18px;
+}
+
+.stage[data-theme='dynamic_pill'] .footer-ornament-bar {
+  width: 112px;
+  height: 4px;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.55);
+}
+
+/* ---------------------------------------------------------------------
+ * Theme 8: VIP Raffle Ticket (`golden_ticket`)
+ * --------------------------------------------------------------------- */
+.stage[data-theme='golden_ticket'] {
+  --t-font-display: 'Montserrat', 'Inter', 'Segoe UI', sans-serif;
+  --t-radius: 0px;
+  --t-accent: #eab308;
+  --t-accent-2: #fef08a;
+  --t-accent-soft: rgba(234, 179, 8, 0.16);
+  --t-accent-glow: rgba(234, 179, 8, 0.42);
+  --t-accent-border: rgba(250, 204, 21, 0.8);
+  --t-pointer: #facc15;
+  --t-surface:
+    linear-gradient(125deg, rgba(254, 240, 138, 0.1) 0%, transparent 28%, rgba(234, 179, 8, 0.08) 54%, transparent 72%),
+    radial-gradient(ellipse 320px 150px at 50% 0%, rgba(234, 179, 8, 0.15), transparent 72%),
+    linear-gradient(160deg, #1b161f 0%, #120f17 55%, #19131c 100%);
+  --t-card-border: none;
+  --t-card-shadow: inset 0 0 32px rgba(0, 0, 0, 0.55);
+  --t-header-bg: linear-gradient(180deg, #fef08a 0%, #eab308 58%, #ca8a04 100%);
+  --t-header-border: 1px solid #fef9c3;
+  --t-header-color: #18120c;
+  --t-header-shadow: 0 3px 12px rgba(234, 179, 8, 0.35);
+  --t-header-line: rgba(250, 204, 21, 0.42);
+  --t-dot-color: #18120c;
+  --t-footer-bar: repeating-linear-gradient(90deg, rgba(250, 204, 21, 0.85) 0 10px, transparent 10px 15px);
+  --t-text-main: #fefce8;
+  --t-text-grad: linear-gradient(180deg, #ffffff 0%, #fef9c3 56%, #eab308 100%);
+  --t-text-dim: rgba(254, 243, 199, 0.82);
+  --t-text-muted: rgba(253, 224, 71, 0.58);
+  --t-tile-bg: linear-gradient(180deg, rgba(40, 32, 46, 0.94), rgba(20, 16, 25, 0.96));
+  --t-tile-border: rgba(250, 204, 21, 0.34);
+  --t-tile-text: #fef9c3;
+  --t-tile-winner-bg: linear-gradient(180deg, rgba(234, 179, 8, 0.42), rgba(71, 48, 8, 0.95));
+  --t-viewport-bg: rgba(10, 8, 13, 0.65);
+  --t-viewport-fade: rgba(18, 15, 23, 0.96);
+  --t-status-bg: rgba(234, 179, 8, 0.16);
+  --t-status-border: rgba(250, 204, 21, 0.68);
+  --t-status-text: #fef08a;
+  --t-progress-grad: linear-gradient(90deg, #ca8a04, #facc15, #fef08a);
+  --t-flap-bg-top: linear-gradient(180deg, #2b2332 0%, #1c1722 100%);
+  --t-flap-bg-bottom: linear-gradient(180deg, #120f17 0%, #231c29 100%);
+  --t-flap-board-bg: #0c0a10;
+  --t-flap-border: rgba(250, 204, 21, 0.45);
+  --t-winner-border: #fef08a;
+  --t-idle-tag-bg: linear-gradient(180deg, #fef08a, #ca8a04);
+  --t-idle-tag-text: #18120c;
+}
+
+.stage[data-theme='golden_ticket'] .hud-wrap {
+  padding: 12px 10px;
+  filter:
+    drop-shadow(0 16px 26px rgba(0, 0, 0, 0.72))
+    drop-shadow(0 0 14px rgba(234, 179, 8, 0.22));
+}
+
+.stage[data-theme='golden_ticket'] .hud-wrap:has(.card.state-replied) {
+  filter:
+    drop-shadow(0 16px 26px rgba(0, 0, 0, 0.72))
+    drop-shadow(0 0 18px rgba(34, 197, 94, 0.42));
+}
+
+.stage[data-theme='golden_ticket'] .hud-wrap:has(.card.state-timeout) {
+  filter:
+    drop-shadow(0 16px 26px rgba(0, 0, 0, 0.72))
+    drop-shadow(0 0 18px rgba(245, 158, 11, 0.42));
+}
+
+.stage[data-theme='golden_ticket'] .card {
+  padding: 14px 46px 12px;
+  border: none;
+  border-radius: 0;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 612 268' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M12 0 H600 A12 12 0 0 0 612 12 V112 A22 22 0 0 0 612 156 V256 A12 12 0 0 0 600 268 H12 A12 12 0 0 0 0 256 V156 A22 22 0 0 0 0 112 V12 A12 12 0 0 0 12 0 Z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 612 268' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M12 0 H600 A12 12 0 0 0 612 12 V112 A22 22 0 0 0 612 156 V256 A12 12 0 0 0 600 268 H12 A12 12 0 0 0 0 256 V156 A22 22 0 0 0 0 112 V12 A12 12 0 0 0 12 0 Z'/%3E%3C/svg%3E");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.stage[data-theme='golden_ticket'] .card.state-replied {
+  box-shadow: inset 0 0 34px rgba(34, 197, 94, 0.28);
+}
+
+.stage[data-theme='golden_ticket'] .card.state-timeout {
+  box-shadow: inset 0 0 34px rgba(245, 158, 11, 0.28);
+}
+
+.stage[data-theme='golden_ticket'] .card-decor {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 612 268' preserveAspectRatio='none'%3E%3Cpath fill='none' stroke='%23eab308' stroke-width='3.2' d='M12 0 H600 A12 12 0 0 0 612 12 V112 A22 22 0 0 0 612 156 V256 A12 12 0 0 0 600 268 H12 A12 12 0 0 0 0 256 V156 A22 22 0 0 0 0 112 V12 A12 12 0 0 0 12 0 Z'/%3E%3Crect x='36' y='9' width='540' height='250' rx='4' fill='none' stroke='rgba(250,204,21,0.28)' stroke-width='1'/%3E%3Cline x1='36' y1='14' x2='36' y2='254' stroke='rgba(250,204,21,0.55)' stroke-width='1.4' stroke-dasharray='4 5'/%3E%3Cline x1='576' y1='14' x2='576' y2='254' stroke='rgba(250,204,21,0.55)' stroke-width='1.4' stroke-dasharray='4 5'/%3E%3Cpath fill='%23facc15' opacity='0.78' d='M18 48 L20.4 53.6 L26 56 L20.4 58.4 L18 64 L15.6 58.4 L10 56 L15.6 53.6 Z M18 204 L20.4 209.6 L26 212 L20.4 214.4 L18 220 L15.6 214.4 L10 212 L15.6 209.6 Z M594 48 L596.4 53.6 L602 56 L596.4 58.4 L594 64 L591.6 58.4 L586 56 L591.6 53.6 Z M594 204 L596.4 209.6 L602 212 L596.4 214.4 L594 220 L591.6 214.4 L586 212 L591.6 209.6 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+.stage[data-theme='golden_ticket'] .header-pill {
+  border-radius: 4px;
+  padding: 4px 18px;
+}
+
+.stage[data-theme='golden_ticket'] .footer-ornament-bar {
+  width: 190px;
+  height: 3px;
+  border-radius: 0;
+}
+
+/* ---------------------------------------------------------------------
+ * Theme 9: Broadcast Lower-Third Ribbon (`broadcast_ribbon`)
+ * --------------------------------------------------------------------- */
+.stage[data-theme='broadcast_ribbon'] {
+  --t-font-display: 'Oswald', 'Montserrat', 'Arial Narrow', sans-serif;
+  --t-font-header: 'Oswald', 'Montserrat', sans-serif;
+  --t-radius: 0px;
+  --t-accent: #ff2e55;
+  --t-accent-2: #ff6b35;
+  --t-accent-soft: rgba(255, 46, 85, 0.18);
+  --t-accent-glow: rgba(255, 46, 85, 0.45);
+  --t-accent-border: rgba(255, 46, 85, 0.85);
+  --t-pointer: #ff2e55;
+  --t-surface: transparent;
+  --t-card-border: none;
+  --t-card-shadow: none;
+  --t-header-bg: linear-gradient(105deg, #ff2e55 0%, #ff5a36 100%);
+  --t-header-border: 1px solid rgba(255, 255, 255, 0.28);
+  --t-header-color: #ffffff;
+  --t-header-shadow: 0 -2px 14px rgba(255, 46, 85, 0.35);
+  --t-header-line: transparent;
+  --t-dot-color: #ffffff;
+  --t-footer-bar: linear-gradient(90deg, transparent, #ff5a36 35%, #ff2e55 85%, #ffffff);
+  --t-text-main: #f8fafc;
+  --t-text-grad: linear-gradient(180deg, #ffffff 0%, #f1f5f9 68%, #cbd5e1 100%);
+  --t-tile-bg: linear-gradient(180deg, rgba(28, 36, 54, 0.92), rgba(14, 19, 30, 0.96));
+  --t-tile-border: rgba(255, 255, 255, 0.18);
+  --t-tile-winner-bg: linear-gradient(135deg, rgba(255, 46, 85, 0.56), rgba(255, 90, 54, 0.36));
+  --t-viewport-bg: rgba(8, 11, 18, 0.62);
+  --t-viewport-fade: rgba(14, 19, 30, 0.96);
+  --t-status-bg: rgba(255, 46, 85, 0.2);
+  --t-status-border: rgba(255, 90, 54, 0.78);
+  --t-status-text: #ffe4e6;
+  --t-progress-grad: linear-gradient(90deg, #ff2e55, #ff6b35);
+  --t-flap-bg-top: linear-gradient(180deg, #242d40 0%, #161c2a 100%);
+  --t-flap-bg-bottom: linear-gradient(180deg, #101520 0%, #1c2436 100%);
+  --t-flap-board-bg: #0b0f18;
+  --t-flap-border: rgba(255, 46, 85, 0.45);
+  --t-winner-border: #ff5a36;
+  --t-idle-tag-bg: linear-gradient(105deg, #ff2e55, #ff5a36);
+  --t-idle-tag-text: #ffffff;
+}
+
+.stage[data-theme='broadcast_ribbon'] .hud-wrap {
+  padding: 24px 10px 22px;
+  filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.7));
+}
+
+.stage[data-theme='broadcast_ribbon'] .card,
+.stage[data-theme='broadcast_ribbon'] .card.state-replied,
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout,
+.stage[data-theme='broadcast_ribbon'] .card.state-locked {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
+  overflow: visible;
+  justify-content: center;
+  gap: 0;
+}
+
+.stage[data-theme='broadcast_ribbon'] .card-decor,
+.stage[data-theme='broadcast_ribbon'] .header-line {
+  display: none !important;
+}
+
+.stage[data-theme='broadcast_ribbon'] .card-header {
+  justify-content: flex-start;
+  padding: 0 26px 0 28px;
+  min-height: 28px;
+  margin-bottom: -1px;
+  z-index: 5;
+}
+
+.stage[data-theme='broadcast_ribbon'] .header-pill {
+  padding: 5px 20px 4px 16px;
+  border-radius: 4px 4px 0 0;
+  border-bottom: none;
+  transform: skewX(-16deg);
+}
+
+.stage[data-theme='broadcast_ribbon'] .header-pill > * {
+  transform: skewX(16deg);
+}
+
+.stage[data-theme='broadcast_ribbon'] .header-label {
+  letter-spacing: 2.4px;
+}
+
+.stage[data-theme='broadcast_ribbon'] .test-badge {
+  right: 18px;
+  transform: translateY(-50%) skewX(-16deg);
+}
+
+.stage[data-theme='broadcast_ribbon'] .reel-section,
+.stage[data-theme='broadcast_ribbon'] .winner-section {
+  position: relative;
+  width: 100%;
+  flex: 0 0 auto;
+  min-height: 164px;
+  padding: 14px 32px 14px 38px;
+  background: linear-gradient(
+    100deg,
+    rgba(13, 17, 28, 0.96) 0%,
+    rgba(19, 25, 42, 0.92) 72%,
+    rgba(13, 17, 28, 0.84) 100%
+  );
+  clip-path: polygon(16px 0, 100% 0, calc(100% - 16px) 100%, 0 100%);
+}
+
+.stage[data-theme='broadcast_ribbon'] .reel-section::before,
+.stage[data-theme='broadcast_ribbon'] .winner-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 22px;
+  background: linear-gradient(180deg, #ff2e55 0%, #ff5a36 100%);
+  clip-path: polygon(16px 0, 22px 0, 6px 100%, 0 100%);
+  pointer-events: none;
+  z-index: 4;
+}
+
+.stage[data-theme='broadcast_ribbon'] .reel-section::after,
+.stage[data-theme='broadcast_ribbon'] .winner-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #ff2e55, #ff5a36 45%, rgba(255, 255, 255, 0.28) 85%, transparent) top / 100% 2px no-repeat,
+    linear-gradient(90deg, #ff2e55, rgba(255, 90, 54, 0.5) 40%, rgba(255, 255, 255, 0.16) 80%, transparent) bottom / 100% 1.5px no-repeat;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .winner-section::before {
+  background: linear-gradient(180deg, #22c55e 0%, #4ade80 100%);
+}
+
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .winner-section::after {
+  background:
+    linear-gradient(90deg, #22c55e, #4ade80 45%, rgba(255, 255, 255, 0.28) 85%, transparent) top / 100% 2px no-repeat,
+    linear-gradient(90deg, #22c55e, rgba(74, 222, 128, 0.45) 40%, rgba(255, 255, 255, 0.16) 80%, transparent) bottom / 100% 1.5px no-repeat;
+}
+
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout .winner-section::before {
+  background: linear-gradient(180deg, #f59e0b 0%, #fbbf24 100%);
+}
+
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout .winner-section::after {
+  background:
+    linear-gradient(90deg, #f59e0b, #fbbf24 45%, rgba(255, 255, 255, 0.28) 85%, transparent) top / 100% 2px no-repeat,
+    linear-gradient(90deg, #f59e0b, rgba(251, 191, 36, 0.45) 40%, rgba(255, 255, 255, 0.16) 80%, transparent) bottom / 100% 1.5px no-repeat;
+}
+
+.stage[data-theme='broadcast_ribbon'] .status-badge,
+.stage[data-theme='broadcast_ribbon'] .idle-last-tag {
+  border-radius: 2px;
+  transform: skewX(-12deg);
+}
+
+.stage[data-theme='broadcast_ribbon'] .case-tile,
+.stage[data-theme='broadcast_ribbon'] .grid-tile,
+.stage[data-theme='broadcast_ribbon'] .case-viewport {
+  border-radius: 2px;
+}
+
+.stage[data-theme='broadcast_ribbon'] .card-footer {
+  padding-top: 5px;
+  align-items: flex-end;
+  padding-right: 22px;
+}
+
+.stage[data-theme='broadcast_ribbon'] .footer-ornament {
+  justify-content: flex-end;
+  min-height: 6px;
+}
+
+.stage[data-theme='broadcast_ribbon'] .footer-ornament-bar {
+  width: 210px;
+  height: 4px;
+  border-radius: 0;
+  transform: skewX(-28deg);
+  box-shadow: 0 0 10px rgba(255, 46, 85, 0.55);
+}
+
+.stage[data-theme='broadcast_ribbon'] .card.state-replied .footer-ornament-bar {
+  background: linear-gradient(90deg, transparent, #22c55e 40%, #4ade80 85%, #ffffff);
+  box-shadow: 0 0 10px rgba(34, 197, 94, 0.55);
+}
+
+.stage[data-theme='broadcast_ribbon'] .card.state-timeout .footer-ornament-bar {
+  background: linear-gradient(90deg, transparent, #f59e0b 40%, #fbbf24 85%, #ffffff);
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.55);
+}
+
+/* ---------------------------------------------------------------------
+ * Theme 10: Clean Minimal (`clean_minimal`) — pure floating outlined text
  * --------------------------------------------------------------------- */
 .stage[data-theme='clean_minimal'] .card-decor,
 .stage[data-theme='clean_minimal'] .header-dot,
